@@ -1,0 +1,12 @@
+Ninja
+Nomad
+Paladin
+Warrior
+Villain
+Seeker
+Thief
+Scavanger
+Mage
+Sorcerer
+Wizard
+Healer
