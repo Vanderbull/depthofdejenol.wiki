@@ -1,4 +1,14 @@
-
+# Nomad
+# Paladin
+# Warrior
+# Villain
+# Seeker
+# Thief
+# Scavanger
+# Mage
+# Sorcerer
+# Wizard
+# Healer
 # Ninja
 
 Hits per level
