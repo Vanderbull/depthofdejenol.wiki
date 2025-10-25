@@ -4,6 +4,22 @@
 In order to better regulate the teaching of magic, the masters
 created classifications for every type of spell. It is from these clas-
 sifications that guilds derive their spell teachings and abilities.
+# Cold
+# Electrical
+# Mind
+# Damage
+# Element
+# Kill
+# Charm
+# Heal
+# Bind
+# Movement
+# Banish
+# Dispell
+# Resistance
+# Visual
+# Magical
+# Protection
 
 # Fire
 Fire was the first of the elements to be controlled by the Sorcerers guild. Spells of this class inflict
