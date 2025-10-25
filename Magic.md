@@ -10,7 +10,15 @@ and quickly moved to master the element of coldness so that both Fire and Cold w
 led by one group. The effectiveness of these spells depends on the experience of the caster and
 the Cold Resistance of the target.
 # Electrical
+After discovering the destructive force of this element, the Sorcerer Masters went to work on
+controlling this strange element that they didn't understand. For decades, they worked to
+make spells of this class controllable, and in the end succeeded. The effectiveness of these
+spells depends on the experience of the caster and the Electrical Resistance of the target
 # Mind
+As the Sorcerers were working on destructive elemental forces, two other guilds, the Mage and
+Wizards guilds, joined together in the study of the mind, and in the process, came up with
+many powerful defensive and aggressive spells. The effectiveness of these spells depends on
+the experience of the caster and the Mind Resistance of the monster.
 # Damage
 # Element
 # Kill
