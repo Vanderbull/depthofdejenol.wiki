@@ -8,14 +8,14 @@ Fire was the first of the elements to be controlled by the Sorcerers guild. Spel
 damage with heat, which can range from a burning candle to a fiery inferno. The effectiveness
 of these spells depends on the experience of the caster and the Fire Resistance of the victim.
 
-## Firebolt - Confirmed
-### Base Level: 2
-### Guilds: Sor
-### Required Stats: 12 Int, 9 Wis
+### Firebolt - Confirmed
+#### Base Level: 2
+#### Guilds: Sor
+#### Required Stats: 12 Int, 9 Wis
 COMBAT Spell, will cause 4 Monsters in 2 Groups to be Fried.
 This simplest of Fire Spells creates a small fireball and hurls it into a group of monsters, burn-
 ing anything that gets in its way.
-### Firebolt 76 0 1 14 0 1 4 2 10 0 0 0 12 9 0 0 0 0
+#### Firebolt 76 0 1 14 0 1 4 2 10 0 0 0 12 9 0 0 0 0
 
 # Cold
 After mastering Fire, the Sorcerers guild sought to prevent rivals from having an equaling force
