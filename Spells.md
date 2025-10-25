@@ -1,18 +1,37 @@
-name	ID	Class	Level	u4	killEffect	affectMonster	affectGroup	damage1	damage2	specialEffect	ReqStr	ReqInt	ReqWis	ReqCon	ReqCha	ReqDex	ReqU7	resistedBy
-Charm of Opening	0	15	1	10	0	0	0	0	0	0	30	12	13	13	0	0	13	0
-Sleep	1	3	1	12	0	11	2	2	10	0	0	0	12	11	0	0	8	0
-Depth Perception	2	16	3	23	0	0	0	0	0	0	12	0	13	13	13	0	0	0
-Soul Search	3	16	6	35	0	0	0	0	0	0	14	0	15	14	0	0	12	0
-Find Direction	4	16	6	45	0	0	0	0	0	0	13	0	14	14	14	0	0	0
-Retrieve Soul	5	16	14	135	0	0	0	0	0	0	15	0	18	18	16	0	18	0
-Protection	6	17	3	14	0	0	0	0	0	0	6	0	11	11	0	11	0	0
-Shock	7	2	1	10	0	10	2	2	10	0	0	0	12	0	0	0	9	0
-Nerve Blank	8	6	1	10	0	13	2	2	10	0	100	0	11	7	0	0	0	0
-Charm Insect	9	7	1	10	0	0	4	1	10	3	83	0	12	12	0	0	0	0
-Detect Rock	10	10	1	11	0	0	0	0	0	0	11	0	14	14	12	0	0	0
-Cause Wounds	11	4	1	12	0	13	4	2	10	1	0	0	11	11	8	0	11	0
-Minor Heal	12	9	2	13	0	0	0	0	5	2	0	0	13	13	0	0	0	0
-Poison	13	5	2	13	0	12	4	2	15	5	0	0	10	10	9	0	14	0
+name	
+ID	
+Class	
+Level	
+u4	
+killEffect	
+affectMonster	
+affectGroup	
+damage1	
+damage2	
+specialEffect	
+ReqStr	
+ReqInt	
+ReqWis	
+ReqCon	
+ReqCha	
+ReqDex	
+ReqU7	
+resistedBy
+
+# Charm of Opening	0	15	1	10	0	0	0	0	0	0	30	12	13	13	0	0	13	0
+# Sleep	1	3	1	12	0	11	2	2	10	0	0	0	12	11	0	0	8	0
+# Depth Perception	2	16	3	23	0	0	0	0	0	0	12	0	13	13	13	0	0	0
+# Soul Search	3	16	6	35	0	0	0	0	0	0	14	0	15	14	0	0	12	0
+# Find Direction	4	16	6	45	0	0	0	0	0	0	13	0	14	14	14	0	0	0
+# Retrieve Soul	5	16	14	135	0	0	0	0	0	0	15	0	18	18	16	0	18	0
+# Protection	6	17	3	14	0	0	0	0	0	0	6	0	11	11	0	11	0	0
+# Shock	7	2	1	10	0	10	2	2	10	0	0	0	12	0	0	0	9	0
+# Nerve Blank	8	6	1	10	0	13	2	2	10	0	100	0	11	7	0	0	0	0
+# Charm Insect	9	7	1	10	0	0	4	1	10	3	83	0	12	12	0	0	0	0
+# Detect Rock	10	10	1	11	0	0	0	0	0	0	11	0	14	14	12	0	0	0
+# Cause Wounds	11	4	1	12	0	13	4	2	10	1	0	0	11	11	8	0	11	0
+# Minor Heal	12	9	2	13	0	0	0	0	5	2	0	0	13	13	0	0	0	0
+# Poison	13	5	2	13	0	12	4	2	15	5	0	0	10	10	9	0	14	0
 Charm Animal	14	7	2	14	0	0	4	1	15	5	82	0	12	12	0	14	0	0
 Sight Veil	15	14	2	15	0	0	0	0	0	0	4	0	12	12	0	12	0	0
 See Invisible	16	14	2	15	0	0	0	0	0	0	5	0	12	12	0	12	0	0
