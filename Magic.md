@@ -414,7 +414,7 @@ among the most difficult to break.
 NON-COMBAT Spell, will l1eal hits.
 This general heal spell is useful for removing small wounds
 only, so it will not help any other type of injury.
-Cure Poison
+# Cure Poison
 Dominate Giant
 Base Level : 10
 Guilds: Mag
@@ -422,34 +422,34 @@ Required Stats: 18 Int, 18 Wis, 18 Cha
 COMBAT Spell, will cause 4 giants in I Group to be Charmed.
 This will affect giants with the same potency of advanced Control that constitutes the Domi-
 nate class of spells.
-Soul Entrapment
+# Soul Entrapment
 Base Level : 12
 Guilds: Mag
 Required Stats: 18 Int, 21 Wis, 18 Con, 22 Cha
 COMBAT Spell, will cause 4 Monsters in 1 Group to be Charmed.
 The most advanced of all charm spells, only a master Mage has the ability to cast this magic
 and control any creature, living or not.
-Bind
+# Bind
 Once the Charm spells were mastered, the Mages guild then realized that once a creature had
 been befriending or dominated that a way to keep the creature under control was required. It
 was for this reason that the Bind class of spells was introduced - to reinforce a companions
 ' binding' to make it harder for them to break away from their master. Bind spells will not
 work on companions that have joined an adventurer free of will.
-Control
+# Control
 Base Level: 3
 Guilds: Pal, Vil, Mag, Hea
 Required Stats: 13 Int, 13 Wis, 13 Cha
 NON-COMBAT Spell, will remove Poison.
 Very useful to any adventurer, this spell will remove any
 form of poison that has been inflicted on a victim.
-Heal
+# Heal
 Base Level : 4
 Guilds: Pal, Vil, Mag, Hea
 Required Stats: 15 Int, 15 Wis
 NON-COMBAT Spell, will heal hits.
 A more powerful heal spell, this magic is used to repair both small and large wounds. How-
 ever, just as Minor Heal, other ailments are not affected.
-Cure Paralysis
+# Cure Paralysis
 Base Level: 4
 Guilds: Pal, Vil, Mag, Hea
 Required Stats: 6 Str, 11 Int, 11 Wis, 10 Con, 6 Dex
@@ -466,10 +466,10 @@ Required Stats: 12 Int, 12 Wis, 10 Cha
 NON-COMBAT Spell, will increase the Bind level of a companion.
 This spell can be used to reinforce the Bind that is already imposed on a companion. Note:
 This spell will not function on companions that have joined you of their own free will.
-Bind
+# Bind
 Another useful spell, invoking this magic will remove any type of disease that the receiving
 character may be suffering from.
-Raise Dead
+# Raise Dead
 Guilds: Hea
 Base Level: 7
 Required Stats: 13 Str, 16 Int, 16 Wis, 13 Con
@@ -483,7 +483,8 @@ Be aware that this spell will only bring the recipient to life , not heal them .
 This spell is a more powerful version of Control that will renew the Bind on a companion
 when it begins to fade.
 18
-L9RestorationEthereal Portal
+L9
+# RestorationEthereal Portal
 Base Level: 7
 Guilds: Hea
 Required Stats: 17 Int, 17 Wis, 12 ChaBase Level: 5
@@ -498,11 +499,11 @@ Cure
 Base Level: 8
 Guilds: Hea
 Required Stats: 12 Str, 18 Int, 18 Wis, 12 Con
-Displacement
+# Displacement
 NON-COMBAT Spell, will heal hits and remove Poison and Disease.
 This spell will both heal the receiving character's wounds and remove any ailments that the
 character may be suffering from, such as poisons and disease.
-Restore Flesh
+# Restore Flesh
 Base Level: 8
 Guilds: Hea
 Required Stats: 18 Int, 18 Wis, 16 Con, 15 Dex
@@ -516,22 +517,22 @@ NON-COMBAT Spell, will teleport a character or party on tl1e same level.
 A useful spell for teleporting around in the dungeon on the current level. Be warned that if
 the caster teleports outside the bounds of the dungeon or into rock, the caster (and entire
 party will die.)
-Mass Levitate
+# Mass Levitate
 Base Level: 8
 Guilds: See, Wiz
 Required Stats: 12 Str, 16 Int, 16 Wis, 14 Con, 12 Dex
 NON-COMBAT Spell, will Levitate entire party.
 This spell accomplishes the same as Levitate, except it affects an entire party.
-Mass Heal
+# Mass Heal
 Base Level: 8
 Guilds: Hea
 Required Stats: 16 Int, 16 Wis
-Tele port
+# Tele port
 NON-COMBAT Spell, will heal hits far every member of party.Base Level : 12
 Guilds: See, Wiz
 Required Stats: 17 Int, 14 Wis, 11 Con, 17 Dex
 An advanced heal spell that heals the entire party.NON-COMBAT Spell, will teleport a character or party on multiple levels.
-Resurrect
+# Resurrect
 Guilds: Hea
 Base Level: 12
 Required Stats: 21 Int, 21 Wis, 14 Con, 18 Dex
@@ -542,7 +543,7 @@ One of the Seeker's and Wizard's most useful spells that can move the caster and
 up or down and around the dungeon a maximum of three levels. This spell can also be used
 in Combat to transport attacking enemies into solid rock! The effectiveness of this spell in
 Combat is based on the creatures magical resistance.
-Sanctuary
+# Sanctuary
 Base Level: 12
 Guilds: See, Wiz
 Required Stats: 16 Int, 20 Wis, 15 Con
@@ -553,8 +554,8 @@ walls to teleporting long distances these spells are very handy in moving around
 tion that 'Set Sanctuary' was cast last. If 'Se t Sanctuary' as not been cast, nothing will hap-
 pen . Be warned that throwing this spell takes great energy and ages the caster approximately
 one year.
-Detect Rock
-Banish
+# Detect Rock
+# Banish
 Base Level: 1
 Guilds: See, Mag, Wiz
 Required Stats: 14 Int, 14 Wis, 12 Con
@@ -563,7 +564,7 @@ not. Very useful for mapping and finding secret rooms.Taken from the art of demo
 known . Used to banish demons and devils back to the planes of Hell from whence they came,
 the amount of damage inflicted by these spells can sometimes be extensive. The effectiveness
 of these spells depends on the caster's experience and the Magic Resistance of the monster.
-Feather EssenceBanish Devil
+# Feather EssenceBanish Devil
 Base Level: 3
 Guilds: See, Mag, Wiz
 Required Stats: 14 Int, 14 Wis, 14 ConBase Level: 5
@@ -574,7 +575,7 @@ NON-COMBAT Spell, will levitate recipient.COMBAT Spell, will cause 8 Monsters in
 This will cause the recipient to hover in the air, avoiding pits, chutes, water and other danger-
 ous areas. There is always the slight chance that levitation over a space will fail.An ancient spell that invokes the fury of Hell to yank the specified target(s) back to the plane
 from whence they came.
-Banish Demon
+# Banish Demon
 Base Level: 6
 Guilds: Wiz, Hea
 Required Stats: 12 Int, 14 Wis, 10 Con
@@ -582,7 +583,8 @@ COMBAT Spell, will cause 8 Monsters in 4 Groups to be Banisl1ed.
 A dark spell of old, much like Banish Devil , this spell calls upon Hades to take back those
 who have escaped.
 20
-21Resist Disease
+21
+# Resist Disease
 Dis pell
 These types of spell s were actually created in the beginning by the Healer's guild to banish any
 poor soul that a resurrect failed upon, turning the victim into the walking dead . Now since the
@@ -598,7 +600,7 @@ Resist Paralysis
 Base Level: 4
 Guilds: See, Sor, Wiz, Hea
 Required Stats: 14 Int, 16 Wis, 8 Con , 12 Dex
-Dispel UndeadNON-COMBAT Spell, will raise the recipient's Paralysis Resistance to 95%.
+# Dispel UndeadNON-COMBAT Spell, will raise the recipient's Paralysis Resistance to 95%.
 Base Level: 3
 Guilds: Wiz, Hea
 Required Stats: 9 Int, 12 Wis, 6 ConResist Stoning
@@ -608,7 +610,7 @@ Guilds: See, Sor, Wiz , Hea
 Required Stats: 12 lnt, 13 Wis , 12 Con, 10 Cha
 A useful spell when attacked by undead, any targets affected by this spell will instantly break
 down and become dust .NON-COMBAT Spell, will raise the recipient's Stone Resistance to 95%.
-Dispel ElementalResist Magic
+# Dispel ElementalResist Magic
 Base Level: 4
 Guilds: Wiz, Hea
 Required Stats: 15 Int, 15 Wis, 15 Con, 17 Cha
@@ -634,16 +636,16 @@ Base Level: 6
 Guilds: Sor, Wiz
 Required Stats: 12 Str, 12 Int, 16 Wis, 12 Con
 NON-COMBAT Spell, will raise the recipient's Electrical Resistance to 95 %.
-Resist Acidity
+# Resist Acidity
 Base Level: 6
 Guilds: Sor, Wiz
 Required Stats: 10 Str, 13 Int, 10 Wis, 15 Con
-Resistant
+# Resistant
 Initially created by the Sorcerers guild to protect t hemselves from their own destructive forces,
 these spell s are very useful in increasing the resistance of a character from many forms of at-
 tack. The Healers guild also helped in this study and created spe ll s to increase ones resistance
 to Poison and Disease.
-Resist Fire
+# Resist Fire
 Base Level: 3
 Guilds : See, Sor, Wiz, Hea
 Required Stats: 13 Int, 13 Wis, 13 Cha
@@ -652,7 +654,7 @@ NON-COMBAT Spell, will raise the recipient's Acidity Resistance to 95%.
 Visual
 In a co llected effo rt, the Sorcerer's and Wizard's guilds managed to create spells that all owed
 o ne to turn invisible to the naked eye, and a llowed one to see those who were invisible as well .
-Sight Veil
+# Sight Veil
 Base Level: 2
 Guilds: See, Mag, Sor, Wiz
 Required Stats: 12 Int, 12 Wis, 12 Cha
@@ -669,7 +671,7 @@ Base Leve l: 3
 Guilds: See , Sor, Wiz, Hea
 Required Stats: 14 Int, 14 Wis, 10 Con, 12 ChaNON-COMBAT Spell, will cause the receiving character to see Invisible.
 NON-COMBAT Spell, will raise the recipient's Cold Resistance to 95%.This spe ll wi ll enab le a character to see those who are invisible to the naked eye.
-Resist PoisonMass Sight Veil
+# Resist PoisonMass Sight Veil
 Base Level : 4
 Guilds: See, Sor, Wiz, Hea
 Required Stats: 10 Int, 12 Wis, 10 Con, 10 Cha
@@ -680,13 +682,15 @@ Required Stats: 10 Str, 12 Int, 16 Wis, 10 Cha, 10 Dex
 NON-COMBAT Spell, will cause the entire party to become Invisible.
 Thi s spe ll is the same as Sight Veil except that it affects the entire party.
 22
-23MagicalProtection
+23
+# MagicalProtection
 Spells of this nature vary depending on type. Being purely magical and created by various
 guilds, spells of this type usually revolve around some affect that is not supported by any of the
 other classes.Created by the Sorcerer's guild, spells of this type cause the caster, or character receiving the
 spell, to be protected by an invisible field. The power of these fields depends on the skill level
 of the caster.
-Charm of OpeningProtection
+
+# Charm of OpeningProtection
 Base Level: 1
 Guilds: Norn, Nin, Thi, Sea
 Required Stats: 12 Str, 13 Int, 13 Wis, 13 DexBase Level: 3
@@ -702,7 +706,7 @@ Base Level: 8
 Guilds: Sor
 Required Stats: 14 Str, 18 Int, 18 Wis. 12 Con, 12 Cha
 NON-COMBAT Spell, creates a protective field around eve1y character in a party.
-Set Sanctuary
+# Set Sanctuary
 Base Level: 1
 Required Stats: NONE
 
