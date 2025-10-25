@@ -1,66 +1,76 @@
-
-
 # Magical Classifications and Spells
 In order to better regulate the teaching of magic, the masters
 created classifications for every type of spell. It is from these clas-
 sifications that guilds derive their spell teachings and abilities.
+
 # Cold
 After mastering Fire, the Sorcerers guild sought to prevent rivals from having an equaling force
 and quickly moved to master the element of coldness so that both Fire and Cold were control-
 led by one group. The effectiveness of these spells depends on the experience of the caster and
 the Cold Resistance of the target.
+
 # Electrical
 After discovering the destructive force of this element, the Sorcerer Masters went to work on
 controlling this strange element that they didn't understand. For decades, they worked to
 make spells of this class controllable, and in the end succeeded. The effectiveness of these
 spells depends on the experience of the caster and the Electrical Resistance of the target
+
 # Mind
 As the Sorcerers were working on destructive elemental forces, two other guilds, the Mage and
 Wizards guilds, joined together in the study of the mind, and in the process, came up with
 many powerful defensive and aggressive spells. The effectiveness of these spells depends on
 the experience of the caster and the Mind Resistance of the monster.
+
 # Damage
 The creation of these spells came about by accident as one Healer realized that their healing
 magic could be turned to inflict harm . Spells of this type are excellent combative/defensive
 spells that can instantly kill victims just as easily as the originals can be used to heal. The effec-
 tiveness of these spells depends on the experience level of the caster and the Magic Resistance
 of the target.
+
 # Element
 In the Sorcerer's continued study of destruction, which included the study of Acid, Disease and
 Poisons, birthed spells of the Element type. Dead ly in nature , these spells affect many mon-
 sters that other magic's cannot affect. The type of resistance associated with these spells can
 also vary depending on the spell.
+
 # Kill
 Created in a parallel study by the Mage~ and Wizards guilds as they crafted the Mind spells;
 the Kill spells, which revolved around direct mental and spiritual forms of attack, would either
 kill the victin.1 outright or have absolutely no affect. The effectiveness of these spells depends
 on the experience of the caster and the Magic Resistance of the target.
+
 # Charm
 The pride of the :vi ages guild, these types of spells have the ability of controlling certain types
 of creatures r~ngmg froi:n Hum~no1ds to Dragons and causing them to befriend the spellcaster,
 becom1_ng their compa111011 .. It 1s said that none can resist a Mage who has mastered this class
 of magical spells. The effectiveness of these spells depends on the casters experience and the
 Magic and Charm Resistance of the monster.
+
 # Heal
 The first of all spell classes to exist. the Healers guild built the foundation for spells that had
 the ability to heal, take away disease, poisons and other ailments. Shared with the Mages
 guild in good faith, a spell caster with these types of spells is a definite asset to any party of
 characters. Spells of this class either Heal or Raise the dead .
+
 # Bind
 Once the Charm spells were mastered, the Mages guild then realized that once a creature had
 been befriending or dominated that a way to keep the creature under control was required. It
 was for this reason that the Bind class of spells was introduced - to reinforce a companions
 ' binding' to make it harder for them to break away from their master. Bind spells will not
 work on companions that have joined an adventurer free of will.
+
 # Movement
 In an effort to control one's surroundings, the Wizard's guild focused their study towards the
 ability of traveling and moving by the use of magic. Ranging from the ability to walk through
 walls to teleporting long distances these spells are very handy in moving around the dungeon.
+
 # Banish
 Taken from the art of demonology, spells of this kind are of ancient magic, of which little is
 known . Used to banish demons and devils back to the planes of Hell from whence they came,
 the amount of damage inflicted by these spells can sometimes be extensive. The effectiveness
 of these spells depends on the caster's experience and the Magic Resistance of the monster.
+
 # Dispell
 These types of spell s were actually created in the beginning by the Healer's guild to banish any
 poor soul that a resurrect failed upon, turning the victim into the walking dead . Now since the
@@ -68,28 +78,39 @@ Resurrect spells have been mastered and no longer produce these results, the stu
 class turned towards defending one's self from any undead creatures that posed a threat. The
 effectiveness of these spells depends on the casters experience and the Magic Resistance of the
 monster.
+
 # Resistance
 Initially created by the Sorcerers guild to protect t hemselves from their own destructive forces,
 these spell s are very useful in increasing the resistance of a character from many forms of at-
 tack. The Healers guild also helped in this study and created spe ll s to increase ones resistance
 to Poison and Disease.
+
 # Visual
 In a co llected effo rt, the Sorcerer's and Wizard's guilds managed to create spells that all owed
 o ne to turn invisible to the naked eye, and a llowed one to see those who were invisible as well .
+
 # Magical
 Spells of this nature vary depending on type. Being purely magical and created by various
 guilds, spells of this type usually revolve around some affect that is not supported by any of the
 other classes.
+
 # Protection
 Created by the Sorcerer's guild, spells of this type cause the caster, or character receiving the
 spell, to be protected by an invisible field. The power of these fields depends on the skill level
 of the caster.
 
+# Location
+Created by the Mage's guild for failed attempts at movement, spells of this nature are able to lo-
+cate other specified characters or objects, and aid the caster in orientation when lost.
 
-# Fire
-Fire was the first of the elements to be controlled by the Sorcerers guild. Spells of this class inflict
-damage with heat, which can range from a burning candle to a fiery inferno. The effectiveness
-of these spells depends on the experience of the caster and the Fire Resistance of the victim.
+# Retrieve Soul
+Base Level: 14
+Gui ld s: See, Mag
+Required Stats: 18 Int, 18 Wis, 16 Con, 18 Dex
+NON-COMBAT Spell, removes a character from Rock.
+For the times that an unlucky character teleports or wa lks into so lid rock, the only way to retrieve them is with this spell. The caster of the spell must be on the same level that the Rocked character is, or as close as they can get. If the spell is successful, the retrieved character's body will appear at the feet of the caster ready to be carried or resurrected.
+
+---------------------------------------
 
 # Firebolt - Confirmed
 ### Base Level: 2
@@ -823,12 +844,7 @@ Required Stats: 14 Int, 14 Wis, 14 Con
 NON-COMBAT Spell, informs the caster of what direction they are facing.
 Also useful in helping lost explorers ' find themselves' .
 
-# Retrieve Soul
-Base Level: 14
-Gui ld s: See, Mag
-Required Stats: 18 Int, 18 Wis, 16 Con, 18 Dex
-NON-COMBAT Spell, removes a character from Rock.
-For the times that an unlucky character teleports or wa lks into so lid rock, the only way to retrieve them is with this spell. The caster of the spell must be on the same level that the Rocked character is, or as close as they can get. If the spell is successful, the retrieved character's body will appear at the feet of the caster ready to be carried or resurrected.
+
 
 name	
 ID	
