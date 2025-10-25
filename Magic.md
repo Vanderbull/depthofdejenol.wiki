@@ -5,6 +5,10 @@ In order to better regulate the teaching of magic, the masters
 created classifications for every type of spell. It is from these clas-
 sifications that guilds derive their spell teachings and abilities.
 # Cold
+After mastering Fire, the Sorcerers guild sought to prevent rivals from having an equaling force
+and quickly moved to master the element of coldness so that both Fire and Cold were control-
+led by one group. The effectiveness of these spells depends on the experience of the caster and
+the Cold Resistance of the target.
 # Electrical
 # Mind
 # Damage
