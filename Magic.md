@@ -27,21 +27,23 @@ COMBAT Spell, will cause 2 Monsters in I Groups to be Fried.
 A more advanced spell of flame, when invoked, the caster is able to hurl a blue colored magi-
 cal flame at a group of monsters. inflicting margina l damage.
 
-Flamesheet
+# Flamesheet
 Base Level: 5
 Guilds: Sor
 Required Stats: 15 Int, 14 Wis
 COMBAT Spell, will cause 6 Monsters in 3 Groups to be Fried.
 Derived from the Firebolt spell, this spell will summon a wall of fire and hurl towards ones op-
 ponents, usually causing the targets to be burnt to cinders.
-Pillar of Fire
+
+# Pillar of Fire
 Base Level: 7
 Guilds: Sor
 Required Stats: 18 Int, 18 Wis, 16 Dex
 COMBAT Spell. will cause 7 Monsters in 4 Groups to be Fried.
 When invoked, this spell creates a devastating pillar of fire that forms directly in the middle of
 ones opponents and arches outwards. enveloping all who are caught in the flames .
-Sphere of Flames
+
+# Sphere of Flames
 Base Level: 10
 Guilds: Sor
 Required Stats: 20 Int, 21 Wis, 18 Dex
@@ -49,7 +51,7 @@ COMBAT Spell, will cause 10 Monsters in 4 Groups to be Immolated.
 This spell creates a gigantic sphere of fire and hurls it into the midst of ones opponents.
 Once the sphere contacts living matter, it explodes in a immolating blast of fury.
 
-Burning AirThunder Bolt
+Burning Air / Thunder Bolt
 Guilds: Sor
 Base Level : 11
 Required Stats: 21 Int, 21 Wis, 18 DexBase Level: 6
@@ -57,27 +59,30 @@ Guilds : Sor
 Required Stats: 16 Int, 10 Wis, 12 Dex
 COMBAT Spell, will cause 14 Monsters in 4 Groups to be Immolated.COMBAT Spell, will cause 6 Monsters in 3 Groups to be Electrocuted.
 The deadliest Fire spell of all, this hideous magic will cause the air to instantly turn white hot
-around one's opponents, killing almost anything that moves.A more advanced form of Lightning Bolt, this spell triples the damage and affects more tar-
-gets.
-ColdStatic Mesh
+around one's opponents, killing almost anything that moves.A more advanced form of Lightning Bolt, this spell triples the damage and affects more targets.
+# Cold
+# Static Mesh
 After mastering Fire, the Sorcerers guild sought to prevent rivals from having an equaling force
 and quickly moved to master the element of coldness so that both Fire and Cold were control-
 led by one group. The effectiveness of these spells depends on the experience of the caster and
 the Cold Resistance of the target.
-Cold Blast
+
+# Cold Blast
 Guilds: Sor
 Base Level: 7
 Required Stats: 18 Int, 10 Wis, 12 Dex
 COMBAT Spell, will cause 7 Monsters in 4 Groups to be Electrocuted.
 Very little is understood about this spell, which creates an electrical mesh in the middle of
 one's targets and explodes into an electrocuting fury.
-Electric Field
+
+# Electric Field
 Guilds: Sor
 Base Level: 2
 Required Stats: I 2 Int, 9 Wis, 9 Dex
 COMBAT Spell, will cause 4 Monsters in 2 Groups to be Frozen.
 This simple spell creates a blast of air that is cold enough to kill most small creatures.
-Ice Spray
+
+# Ice Spray
 Base Level: 5
 Guilds: Sor
 Required Stats: 16 Int, 8 Wis, 9 Dex
@@ -87,15 +92,18 @@ Required Stats: 17 Int, 12 Wis, 12 Dex
 COMBAT Spell, will cause 12 Monsters in 4 Groups to be Electrocuted.
 The most devastating of electrical spells, very few creatures can withstand the shock delivered
 from this white- hot field of electricity.
+
 Mind
 COMBAT Spell, will cause 6 Monsters in 3 Groups to be Frozen.
 This spell creates a wall of ice and blasts it towards the opponents. The wave of liquid ice
 will almost certainly freeze the victim instantly.
+
 Hail Storm
 As the Sorcerers were working on destructive elemental forces, two other guilds, the Mage and
 Wizards guilds, joined together in the study of the mind, and in the process, came up with
 many powerful defensive and aggressive spells. The effectiveness of these spells depends on
 the experience of the caster and the Mind Resistance of the monster.
+
 Sleep
 Base Level: 8
 Guilds: Sor
@@ -103,6 +111,7 @@ Required Stats: 19 Int, 18 Wis, 12 Dex
 COMBAT Spell, will cause 8 Monsters in 4 Groups to be Frozen.
 A more advanced spell, casting this will create a storm of magical hail that crushes and
 smothers its victims, attempting to freeze and shatter them .
+
 Arctic Storm
 Base Level: 1
 Guilds: Mag, Wiz
@@ -110,6 +119,7 @@ Required Stats: 12 Int, 11 Wis, 8 Dex
 COMBAT Spell, will cause 2 Monsters in 2 Groups to be Slept.
 When cast, this spell attempts to take over the mind and put the designated targets to sleep
 so that they may be killed without a struggle.
+
 Light Spray
 Base Level: 12
 Guilds: Sor
@@ -117,6 +127,7 @@ Required Stats: 21 Int, 20 Wis, 18 Dex
 COMBAT Spell, will cause 12 Monsters in 4 Groups to be Frozen.
 The spell most feared by fire creatures, the storm that is invoked is a collection of all other
 cold spells, and is so intense that very few can survive.
+
 Electrical
 Base Level: 4
 Guilds: Mag, Wiz
@@ -124,11 +135,13 @@ Required Stats: 15 Int, 9 Wis, 9 Dex
 COMBAT Spell, will cause 6 Monsters in 4 Groups to be Dazzled.
 When invoked, this spell creates a mentally projected and amplified light so bright that many
 are instantly killed.
+
 Summon Shade
 After discovering the destructive force of this element, the Sorcerer Masters went to work on
 controlling this strange element that they didn't understand. For decades, they worked to
 make spells of this class controllable, and in the end succeeded. The effectiveness of these
 spells depends on the experience of the caster and the Electrical Resistance of the target.
+
 Shock
 Base Level: 1
 Guilds: Sor
@@ -139,10 +152,12 @@ Required Stats: 14 Int, 12 Wis, 10 Cha, 8 Dex
 COMBAT Spell, will cause 7 Monsters in 4 Groups to be Scared.
 A ghastly spell that creates a mental demon so terrifying that it scares most creatures to
 death.
+
 Precognitive Death
 COMBAT Spell, will cause 2 Monsters in 2 Groups to be Shocked.
 This basic spell creates an electrical arc from the casters hands to the designated targets , at-
 tempting to instantly electrify and kill them.
+
 Lightning Bolt
 Base Level: 12
 Guilds: Mag, Wiz
@@ -157,7 +172,9 @@ COMBAT Spell, will cause 4 Monsters in 2 Groups to be Electrocuted.
 Summoning the power of the storm, this spell pulls electricity from the ground and blasts it
 into the midst of one's targets.
 12
-13DamageElement
+13
+Damage
+Element
 The creation of these spells came about by accident as one Healer realized that their healing
 magic could be turned to inflict harm . Spells of this type are excellent combative/defensive
 spells that can instantly kill victims just as easily as the originals can be used to heal. The effec-
@@ -166,6 +183,7 @@ of the target.In the Sorcerer's continued study of destruction, which included t
 Poisons, birthed spells of the Element type. Dead ly in nature , these spells affect many mon-
 sters that other magic's cannot affect. The type of resistance associated with these spells can
 also vary depending on the spell.
+
 Poison
 Cause Wound
 Guilds: Vil, Sor, Hea
@@ -179,6 +197,7 @@ When cast, this spell attempts to rupture the internal and external tissues of t
 kill them.This usefid spell introduces a deadly poison into the system of the casters targets. This fast-
 acting toxin causes para lysis of the respirato ry system, asphyxiating even the strongest crea-
 tures .
+
 Cause Heavy WoundsLeprosy
 Base Level: 4
 Guilds : Wiz , Hea
@@ -194,6 +213,7 @@ Leprosy, that qu ite often, the victim falls apart and dies horribly.
 PowerBase Leve l: 6
 Gui lds: Sor
 Required Stats: 10 Str, 10 Int, 12 Wis, I 0 Con, 15 Dex
+
 Acidic Spray
 Base Level: 5
 Gui lds: Wiz , Hea
@@ -685,20 +705,23 @@ NON-COMBAT Spell, creates a protective field around eve1y character in a party.
 Set Sanctuary
 Base Level: 1
 Required Stats: NONE
-Mass Protection
+
+# Mass Protection
 Guilds: Norn, War, Pal, Nin, Vil, See, Thi, Sea, Mag, Sor, Wiz , Hea
 This spell does exactly what Protection does, except that it affects the entire party.
 NON-COMBAT Spell, will set the "Sanctuary" return location.
 Casting this spell will set the caster's "Sa nctuary'' location . This means that when the caster
 casts Sanctuary, he or she will then be returned to the exact location where Set Sanctuary
 was last cast.
-Depth Perception
+
+# Depth Perception
 Base Level: 3
 Guilds: See, Mag, Wiz
 Required Stats: 13 Int, 13 Wis, 13 Con
 NON-COMBAT Spell, informs the caster of what level they are on.
 Useful in helping lost explorers ' find themse lves' .
-Soul Search
+
+# Soul Search
 Base Level : 6
 Guilds: See, Mag, Wiz
 Required Stats: 15 Int, 14 Wis, 12 Dex
@@ -707,21 +730,20 @@ This spell allows the caster to search for another character. The caster wi ll r
 coordinates, relative to the spe ll caster, of where the searched soul is (if they are on the same
 level). If the character being searched for is not on the same level as the caster, an up or
 down va lu e will be returned.
-Find Direction
+
+# Find Direction
 Base Level: 6
 Guilds: See, Mag, Wiz
 Required Stats: 14 Int, 14 Wis, 14 Con
 NON-COMBAT Spell, informs the caster of what direction they are facing.
 Also useful in helping lost explorers ' find themselves' .
-Retrieve Soul
+
+# Retrieve Soul
 Base Level: 14
 Gui ld s: See, Mag
 Required Stats: 18 Int, 18 Wis, 16 Con, 18 Dex
 NON-COMBAT Spell, removes a character from Rock.
-For the times that an unlucky character teleports or wa lks into so lid rock, the only way to re-
-trieve them is with this spell. The caster of the spell must be on the same level that the
-Rocked character is, or as close as they can get. If the spell is successfu l, the retrieved charac-
-ter's body will appear at the feet of the caster ready to be carried or resurrected.
+For the times that an unlucky character teleports or wa lks into so lid rock, the only way to retrieve them is with this spell. The caster of the spell must be on the same level that the Rocked character is, or as close as they can get. If the spell is successful, the retrieved character's body will appear at the feet of the caster ready to be carried or resurrected.
 
 name	
 ID	
