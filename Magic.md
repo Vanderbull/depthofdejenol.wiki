@@ -17,6 +17,39 @@ This simplest of Fire Spells creates a small fireball and hurls it into a group 
 ing anything that gets in its way.
 #### Firebolt 76 0 1 14 0 1 4 2 10 0 0 0 12 9 0 0 0 0
 
+# Blue Flame
+### Base Level: 4
+### Guilds: Sor
+### Required Stats: 14 Int, 10 Wis
+COMBAT Spell, will cause 2 Monsters in I Groups to be Fried.
+A more advanced spell of flame, when invoked, the caster is able to hurl a blue colored magi-
+cal flame at a group of monsters. inflicting margina l damage.
+
+# Flamesheet
+Base Level: 5
+Guilds: Sor
+Required Stats: 15 Int, 14 Wis
+COMBAT Spell, will cause 6 Monsters in 3 Groups to be Fried.
+Derived from the Firebolt spell, this spell will summon a wall of fire and hurl towards ones op-
+ponents, usually causing the targets to be burnt to cinders.
+
+# Pillar of Fire
+Base Level: 7
+Guilds: Sor
+Required Stats: 18 Int, 18 Wis, 16 Dex
+COMBAT Spell. will cause 7 Monsters in 4 Groups to be Fried.
+When invoked, this spell creates a devastating pillar of fire that forms directly in the middle of
+ones opponents and arches outwards. enveloping all who are caught in the flames .
+
+# Sphere of Flames
+Base Level: 10
+Guilds: Sor
+Required Stats: 20 Int, 21 Wis, 18 Dex
+COMBAT Spell, will cause 10 Monsters in 4 Groups to be Immolated.
+This spell creates a gigantic sphere of fire and hurls it into the midst of ones opponents.
+Once the sphere contacts living matter, it explodes in a immolating blast of fury.
+
+
 # Cold
 After mastering Fire, the Sorcerers guild sought to prevent rivals from having an equaling force
 and quickly moved to master the element of coldness so that both Fire and Cold were control-
@@ -127,37 +160,8 @@ For the times that an unlucky character teleports or wa lks into so lid rock, th
 ---------------------------------------
 
 
-# Blue Flame
-### Base Level: 4
-### Guilds: Sor
-### Required Stats: 14 Int, 10 Wis
-COMBAT Spell, will cause 2 Monsters in I Groups to be Fried.
-A more advanced spell of flame, when invoked, the caster is able to hurl a blue colored magi-
-cal flame at a group of monsters. inflicting margina l damage.
 
-# Flamesheet
-Base Level: 5
-Guilds: Sor
-Required Stats: 15 Int, 14 Wis
-COMBAT Spell, will cause 6 Monsters in 3 Groups to be Fried.
-Derived from the Firebolt spell, this spell will summon a wall of fire and hurl towards ones op-
-ponents, usually causing the targets to be burnt to cinders.
 
-# Pillar of Fire
-Base Level: 7
-Guilds: Sor
-Required Stats: 18 Int, 18 Wis, 16 Dex
-COMBAT Spell. will cause 7 Monsters in 4 Groups to be Fried.
-When invoked, this spell creates a devastating pillar of fire that forms directly in the middle of
-ones opponents and arches outwards. enveloping all who are caught in the flames .
-
-# Sphere of Flames
-Base Level: 10
-Guilds: Sor
-Required Stats: 20 Int, 21 Wis, 18 Dex
-COMBAT Spell, will cause 10 Monsters in 4 Groups to be Immolated.
-This spell creates a gigantic sphere of fire and hurls it into the midst of ones opponents.
-Once the sphere contacts living matter, it explodes in a immolating blast of fury.
 
 Burning Air / Thunder Bolt
 Guilds: Sor
