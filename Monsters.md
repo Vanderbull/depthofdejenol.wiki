@@ -1,6 +1,4 @@
-
-Name
-Orc
+# Orc
 Size
 Normal
 Class
