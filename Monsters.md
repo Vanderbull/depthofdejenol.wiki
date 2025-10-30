@@ -275,3 +275,24 @@ These monsters are part of the broader population that can be found roaming the 
     Snook
 
     Tengu
+
+
+
+
+
+Name
+Kobold
+Size
+Normal
+Class
+Humanoid
+Natural Alignment
+Neutral
+Att/Def
+23/6
+Average Hits
+5
+Stats
+9 STR, 9 CON, 7 DEX
+Special Attributes
+Fire Resistance
