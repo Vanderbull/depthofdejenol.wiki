@@ -21,5 +21,5 @@ These files should not be deleted under any circumstance.
     mdata2.mdr: Spells V
     mdata3.mdr: Items V
     mdata5.mdr: Monsters
-    mdata11.mdr: Dungeon layout
+    mdata11.mdr: Dungeon layout V
     mg11.dll: Image files
