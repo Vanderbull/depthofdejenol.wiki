@@ -20,6 +20,6 @@ These files should not be deleted under any circumstance.
     mdata1.mdr: Race and guild information V
     mdata2.mdr: Spells V
     mdata3.mdr: Items V
-    mdata5.mdr: Monsters
+    mdata5.mdr: Monsters V
     mdata11.mdr: Dungeon layout V
     mg11.dll: Image files
