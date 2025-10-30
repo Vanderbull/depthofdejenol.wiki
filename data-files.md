@@ -17,9 +17,9 @@ Vital .mdr Files
 
 These files should not be deleted under any circumstance.
 
-    mdata1.mdr: Race and guild information
-    mdata2.mdr: Spells
-    mdata3.mdr: Items
+    mdata1.mdr: Race and guild information V
+    mdata2.mdr: Spells V
+    mdata3.mdr: Items V
     mdata5.mdr: Monsters
     mdata11.mdr: Dungeon layout
     mg11.dll: Image files
