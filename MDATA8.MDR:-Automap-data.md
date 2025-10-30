@@ -1,4 +1,7 @@
-﻿namespace MordorDataLibrary.Models;
+﻿https://github.com/JKaniarz/libDejenol/blob/master/examples/revealmap.cpp
+
+
+namespace MordorDataLibrary.Models;
 
 [DataRecordLength(StaticValues.Data08RecordLength)]
 [UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
