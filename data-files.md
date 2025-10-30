@@ -8,9 +8,9 @@ If deleted, these files are recreated on a subsequent execution of Mordor.exe, a
     mdata8.mdr: Automap data
     mdata9.mdr: Guild logs V
     mdata10.mdr: Current condition of dungeon (ie, treasure chest locations, presence of monsters in certain rooms)
-    mdata12.mdr: Existing parties
+    mdata12.mdr: Existing parties V
     mdata13.mdr: Library entries
-    mdata14.mdr: Hall of records
+    mdata14.mdr: Hall of records V
     mdata15.mdr: Confinement creatures
 
 Vital .mdr Files
