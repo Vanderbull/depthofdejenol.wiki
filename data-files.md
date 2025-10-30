@@ -4,7 +4,7 @@ If deleted, these files are recreated on a subsequent execution of Mordor.exe, a
 
     mdata4.mdr: Character information
     mdata6.mdr: General Store contents V
-    mdata7.mdr: Current guildmasters
+    mdata7.mdr: Current guildmasters V
     mdata8.mdr: Automap data
     mdata9.mdr: Guild logs
     mdata10.mdr: Current condition of dungeon (ie, treasure chest locations, presence of monsters in certain rooms)
