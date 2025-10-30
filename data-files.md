@@ -2,7 +2,7 @@ Data Files
 
 If deleted, these files are recreated on a subsequent execution of Mordor.exe, and are not necessary for the program to run. Deleting any of these erases what they contains, returning the data to how it would've been upon the original startup of Mordor.
 
-    mdata4.mdr: Character information
+    mdata4.mdr: Character information V
     mdata6.mdr: General Store contents V
     mdata7.mdr: Current guildmasters V
     mdata8.mdr: Automap data
