@@ -23,3 +23,6 @@ These files should not be deleted under any circumstance.
     mdata5.mdr: Monsters V
     mdata11.mdr: Dungeon layout V
     mg11.dll: Image files
+
+
+https://github.com/JKaniarz/libDejenol/blob/master/libDejenol/MLoader.cpp
