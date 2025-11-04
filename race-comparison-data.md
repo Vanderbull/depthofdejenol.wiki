@@ -43,3 +43,29 @@ Osiri | 5 | 3 | 3 | 7 | 3 | 10
 Troll | 6 | 3 | 3 | 6 | 3 | 6
 
 </div></div></table-block></response-element></div></div>
+
+
+---------------------------------------------
+<img width="1920" height="1080" alt="Screenshot From 2025-10-31 02-14-45" src="https://github.com/user-attachments/assets/25961358-8b8f-4e8f-81f4-80ee77bf62ab" />
+<img width="1920" height="1080" alt="Screenshot From 2025-10-31 02-14-59" src="https://github.com/user-attachments/assets/77a4f3f5-c0db-4344-bd19-3f6d1c843566" />
+<img width="1920" height="1080" alt="Screenshot From 2025-10-31 02-15-16" src="https://github.com/user-attachments/assets/189174a4-b949-47b2-b14d-f1cbbf78f3eb" />
+<img width="1920" height="1080" alt="Screenshot From 2025-10-31 02-15-20" src="https://github.com/user-attachments/assets/16383682-c036-4159-993f-5347531953c0" />
+<img width="1920" height="1080" alt="Screenshot From 2025-10-31 02-15-24" src="https://github.com/user-attachments/assets/40ff0eed-723e-4a69-9e2a-5f7f9c07f7af" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-14-27" src="https://github.com/user-attachments/assets/aab9affe-8166-4f1c-8e98-b3113249978e" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-14-38" src="https://github.com/user-attachments/assets/dcf9d749-ec1b-4a49-bd6e-e3e9dd996bbf" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-14-51" src="https://github.com/user-attachments/assets/80502395-0135-4548-8411-f9426f0090d2" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-15-01" src="https://github.com/user-attachments/assets/b1279850-a61a-43e9-85be-7e6f4248ffb1" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-15-15" src="https://github.com/user-attachments/assets/6cc5fae7-fdf1-479e-8c91-9bb3470b62d0" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-15-29" src="https://github.com/user-attachments/assets/88d57387-d058-47c9-80e0-75b7f41530ba" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-15-41" src="https://github.com/user-attachments/assets/b14eae8b-ae8a-4b70-b24a-086f69b739b4" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-15-52" src="https://github.com/user-attachments/assets/5fc6a949-b52c-4fb8-9044-c73cc6384d8f" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-16-13" src="https://github.com/user-attachments/assets/1988b2d3-4451-4acb-8e55-f7e2b02f3bae" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-17-07" src="https://github.com/user-attachments/assets/931a5289-78dd-4195-af6e-24f148237659" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-17-21" src="https://github.com/user-attachments/assets/d0de875e-82d5-4be7-97d7-9d77889d1191" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-17-30" src="https://github.com/user-attachments/assets/2a80aa3c-abc0-4159-ad85-3d4fddc7237e" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-17-46" src="https://github.com/user-attachments/assets/0ace017f-9c65-41d4-bf80-fd8e95551cc2" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-18-32" src="https://github.com/user-attachments/assets/aa029c39-21ae-442f-a2d9-5f1163953590" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-18-42" src="https://github.com/user-attachments/assets/9e66e0f3-cf33-46a9-84b5-79fd212c584b" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-18-54" src="https://github.com/user-attachments/assets/a208a2c7-f538-4f8f-9846-670eae75ee14" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-19-03" src="https://github.com/user-attachments/assets/9d02d3f6-3981-4e15-a51b-e0589efebb34" />
+<img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-19-11" src="https://github.com/user-attachments/assets/efd14c2b-2b52-4fe0-9268-9c62b271c37b" />
