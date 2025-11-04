@@ -69,3 +69,5 @@ Troll | 6 | 3 | 3 | 6 | 3 | 6
 <img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-18-54" src="https://github.com/user-attachments/assets/a208a2c7-f538-4f8f-9846-670eae75ee14" />
 <img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-19-03" src="https://github.com/user-attachments/assets/9d02d3f6-3981-4e15-a51b-e0589efebb34" />
 <img width="1920" height="1080" alt="Screenshot From 2025-11-04 02-19-11" src="https://github.com/user-attachments/assets/efd14c2b-2b52-4fe0-9268-9c62b271c37b" />
+
+<img width="1920" height="1080" alt="Screenshot From 2025-10-31 02-04-42" src="https://github.com/user-attachments/assets/9ae7a333-edc4-4e66-af21-08cffb53e1a3" />
