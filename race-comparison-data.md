@@ -27,3 +27,19 @@ Osiri | Medium Lifespan (90%?) | Normal | High natural resistances mentioned (90
 Troll | Medium Lifespan | Normal | Cannot be Warrior or Wizard. | Yes / Yes / No
 
 </div></div></table-block></response-element></div></div>
+
+
+<p>Here is the table showing the <b>Racial Attribute Lower Bound</b> for the nine playable races in <i>Mordor: The Depths of Dejenol</i>. These are the minimum values you can choose or the default value before spending build points:</p><div class="horizontal-scroll-wrapper"><div class="table-block-component"><response-element class="" ng-version="0.0.0-PLACEHOLDER"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!---->
+Race | STR (Strength) | INT (Intelligence) | WIS (Wisdom) | CON (Constitution) | CHA (Charisma) | DEX (Dexterity)
+-- | -- | -- | -- | -- | -- | --
+Human | 4 | 4 | 4 | 6 | 5 | 6
+Elf | 3 | 7 | 7 | 3 | 3 | 3
+Giant | 12 | 4 | 3 | 9 | 2 | 3
+Gnome | 4 | 7 | 5 | 3 | 9 | 6
+Dwarf | 3 | 3 | 7 | 3 | 3 | 5
+Ogre | 9 | 3 | 3 | 9 | 3 | 5
+Morloch | 6 | 3 | 5 | 3 | 2 | 5
+Osiri | 5 | 3 | 3 | 7 | 3 | 10
+Troll | 6 | 3 | 3 | 6 | 3 | 6
+
+</div></div></table-block></response-element></div></div>
