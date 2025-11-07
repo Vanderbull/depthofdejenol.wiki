@@ -1,4 +1,6 @@
-strongest Crashland 14 strength
+** strongest  
+Set by Orgignal RecordHolder "Crashland"  
+With a 14 Strength
 smartest  mager  15 inteligence
 wisest theshal 18 wisdom
 healthiest orgal 14 constitution
