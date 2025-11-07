@@ -1,17 +1,30 @@
-** strongest  
-Set by Orgignal RecordHolder "Crashland"  
-With a 14 Strength
-smartest  mager  15 inteligence
-wisest theshal 18 wisdom
-healthiest orgal 14 constitution
-most attractive alaya 15 charisma
-quickest nimblefingers 17 dexterity
-deadlist create defeated crashland kobold
-most experienced explorer crashland 1332451 experience
-wealthiest explorer nimblefingers 5466453 gold
-master of fighting  morgul combined fighting skills of 17
-master of magic ge'nal knowledge and power of 6
-master of thieving nimblefingers total thieving skill of 15
+**Strongest**  
+Set by Original RecordHolder "Crashland"  
+With a 14 Strength  
+
+
+**Smartest**  
+mager  15 inteligence  
+**wisest**  
+theshal 18 wisdom  
+**healthiest**  
+orgal 14 constitution  
+**most attractive**  
+alaya 15 charisma  
+**quickest**  
+nimblefingers 17 dexterity  
+**deadlist creature defeated**  
+crashland kobold  
+**most experienced explorer**  
+crashland 1332451 experience  
+**wealthiest explorer**  
+nimblefingers 5466453 gold  
+**master of fighting**  
+morgul combined fighting skills of 17  
+**master of magic**  
+ge'nal knowledge and power of 6  
+**master of thieving**  
+nimblefingers total thieving skill of 15  
 
 Mdata14.mdr Data File Format
 [Jump to navigation](https://dejenol.com/index.php?title=Mdata14.mdr_Data_File_Format#mw-head)
