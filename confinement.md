@@ -1,3 +1,10 @@
+Dungeon Depth/Monster Tier: Monsters that appear in the Confinement shop will generally correlate with the power and level of the party accessing the shop, or the power of monsters encountered in the dungeon.
+
+    Lower-level monsters (like Boars, Bats, etc.) are common early on.
+
+    Higher-level, more powerful creatures from the deeper dungeons are rare and expensive additions to the stock.
+
+
 Resting in the City: The game performs a check when you wake up from a rest in the City. This check updates the pool of available monsters in Confinement and the stock of items in the General Store.
 
 
