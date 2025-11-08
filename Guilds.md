@@ -95,7 +95,6 @@ Cha
 Dex
     15
 # Warrior
-Warrior
 
 Hits per level
     6 until level 28
@@ -142,7 +141,6 @@ Cha
 Dex
     8
 # Villain
-Villain
 
 Hits per level
     4 until level 26
@@ -237,7 +235,6 @@ Cha
 Dex
     13
 # Thief
-Thief
 
 Hits per level
     3 until level 21
@@ -333,8 +330,6 @@ Cha
 Dex
     14
 # Mage
-
-Mage
 
 Hits per level
     3 until level 27
@@ -440,6 +435,7 @@ Perception
     2
 
 Requirements
+
 Race
     Human
     Elf
@@ -447,6 +443,7 @@ Race
     Dwarf
     Morloch
     Osiri
+
 Alignment
     any
 Str
@@ -461,6 +458,7 @@ Cha
     5
 Dex
     8
+
 # Healer
 # Ninja
 
@@ -473,7 +471,7 @@ Exp to level
 Quest chance
     35%
 
-Abilities
+**Abilities**
 
 Thieving
     7
@@ -488,13 +486,15 @@ Fighting
 Perception
     6
 
-Requirements
+**Requirements**
 
-Race
+**Race**
     Human
     Troll
-Alignment
+
+**Alignment**
     Good and Evil
+
 Str
     13
 Int
