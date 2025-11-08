@@ -1,7 +1,5 @@
 # Nomad
 
-Nomad
-
 Hits per level
     5 until level 30
 Max Att/Def
