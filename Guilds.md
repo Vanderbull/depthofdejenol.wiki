@@ -9,7 +9,7 @@ Exp to level
 Quest chance
     20%
 
-Abilities
+**Abilities**
 
 Thieving
     5
@@ -18,12 +18,14 @@ Fighting
 Perception
     5
 
-Requirements
+**Requirements**
 
-Race
+**Race**
     any
-Alignment
+
+**Alignment**
     any
+
 Str
     1
 Int
@@ -37,7 +39,7 @@ Cha
 Dex
     1
 
-Hits
+**Hits**
 
 When gaining a nomad level, if the new nomad level is a character's single highest guild level and is 30 or below, the character gains 5 hits, plus a random bonus for high constitution. If the new nomad level is a character's single highest guild level and is 31 or above, the character gains 1 hit, with no constitution bonus. If the new nomad level is tied with or lower than any of the character's other guild levels, the character gains no hits. 
 
@@ -49,7 +51,6 @@ When gaining a nomad level, if the new nomad level is a character's single highe
 
 
 # Paladin
-Paladin
 
 Hits per level
     5 until level 29
