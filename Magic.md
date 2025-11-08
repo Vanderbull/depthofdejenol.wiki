@@ -9,21 +9,19 @@ damage with heat, which can range from a burning candle to a fiery inferno. The 
 of these spells depends on the experience of the caster and the Fire Resistance of the victim.
 
 ### Firebolt - Confirmed
-#### Base Level: 2
-#### Guilds: Sor
-#### Required Stats: 12 Int, 9 Wis
-COMBAT Spell, will cause 4 Monsters in 2 Groups to be Fried.
-This simplest of Fire Spells creates a small fireball and hurls it into a group of monsters, burn-
-ing anything that gets in its way.
-#### Firebolt 76 0 1 14 0 1 4 2 10 0 0 0 12 9 0 0 0 0
+Base Level: 2  
+Guilds: Sor  
+Required Stats: 12 Int, 9 Wis  
+COMBAT Spell, will cause 4 Monsters in 2 Groups to be Fried.  
+This simplest of Fire Spells creates a small fireball and hurls it into a group of monsters, burning anything that gets in its way.  
+Firebolt 76 0 1 14 0 1 4 2 10 0 0 0 12 9 0 0 0 0  
 
 # Blue Flame
-### Base Level: 4
-### Guilds: Sor
-### Required Stats: 14 Int, 10 Wis
-COMBAT Spell, will cause 2 Monsters in I Groups to be Fried.
-A more advanced spell of flame, when invoked, the caster is able to hurl a blue colored magi-
-cal flame at a group of monsters. inflicting margina l damage.
+Base Level: 4  
+Guilds: Sor  
+Required Stats: 14 Int, 10 Wis  
+COMBAT Spell, will cause 2 Monsters in I Groups to be Fried.  
+A more advanced spell of flame, when invoked, the caster is able to hurl a blue colored magical flame at a group of monsters. inflicting marginal damage.
 
 # Flamesheet
 Base Level: 5
