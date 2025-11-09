@@ -48,7 +48,7 @@ This spell creates a gigantic sphere of fire and hurls it into the midst of ones
 Guilds: Sor  
 Base Level : 11  
 Required Stats: 21 Int, 21 Wis, 18 Dex  
-COMBAT Spell, will cause 14 Monsters in 4 Groups to be Immolated. The deadliest Fire spell of all, this hideous magic will cause the air to instantly turn white hot around one's opponents, killing almost anything that moves.
+COMBAT Spell, will cause 14 Monsters in 4 Groups to be Immolated. The deadliest Fire spell of all, this hideous magic will cause the air to instantly turn white hot around one's opponents, killing almost anything that moves.  
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/82896e6a-ce19-4f0e-b9cf-e7b2820e7879" />
 
 
