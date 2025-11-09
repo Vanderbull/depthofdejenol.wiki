@@ -42,7 +42,8 @@ Base Level: 10
 Guilds: Sor  
 Required Stats: 20 Int, 21 Wis, 18 Dex  
 COMBAT Spell, will cause 10 Monsters in 4 Groups to be Immolated.  
-This spell creates a gigantic sphere of fire and hurls it into the midst of ones opponents. Once the sphere contacts living matter, it explodes in a immolating blast of fury.
+This spell creates a gigantic sphere of fire and hurls it into the midst of ones opponents. Once the sphere contacts living matter, it explodes in a immolating blast of fury.  
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/fa8dd0ab-a3af-429f-a5b5-1988d9a080a2" />
 
 ### Burning Air - Confirmed
 Guilds: Sor  
