@@ -45,9 +45,9 @@ COMBAT Spell, will cause 10 Monsters in 4 Groups to be Immolated.
 This spell creates a gigantic sphere of fire and hurls it into the midst of ones opponents. Once the sphere contacts living matter, it explodes in a immolating blast of fury.
 
 ### Burning Air - Confirmed
-Guilds: Sor
-Base Level : 11
-Required Stats: 21 Int, 21 Wis, 18 Dex
+Guilds: Sor  
+Base Level : 11  
+Required Stats: 21 Int, 21 Wis, 18 Dex  
 COMBAT Spell, will cause 14 Monsters in 4 Groups to be Immolated. The deadliest Fire spell of all, this hideous magic will cause the air to instantly turn white hot around one's opponents, killing almost anything that moves.
 
 
