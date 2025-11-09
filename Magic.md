@@ -24,29 +24,25 @@ COMBAT Spell, will cause 2 Monsters in I Groups to be Fried.
 A more advanced spell of flame, when invoked, the caster is able to hurl a blue colored magical flame at a group of monsters. inflicting marginal damage.
 
 # Flamesheet
-Base Level: 5
-Guilds: Sor
-Required Stats: 15 Int, 14 Wis
-COMBAT Spell, will cause 6 Monsters in 3 Groups to be Fried.
-Derived from the Firebolt spell, this spell will summon a wall of fire and hurl towards ones op-
-ponents, usually causing the targets to be burnt to cinders.
+Base Level: 5  
+Guilds: Sor  
+Required Stats: 15 Int, 14 Wis  
+COMBAT Spell, will cause 6 Monsters in 3 Groups to be Fried.  
+Derived from the Firebolt spell, this spell will summon a wall of fire and hurl towards ones opponents, usually causing the targets to be burnt to cinders.
 
 # Pillar of Fire
-Base Level: 7
-Guilds: Sor
-Required Stats: 18 Int, 18 Wis, 16 Dex
-COMBAT Spell. will cause 7 Monsters in 4 Groups to be Fried.
-When invoked, this spell creates a devastating pillar of fire that forms directly in the middle of
-ones opponents and arches outwards. enveloping all who are caught in the flames .
+Base Level: 7  
+Guilds: Sor  
+Required Stats: 18 Int, 18 Wis, 16 Dex  
+COMBAT Spell. will cause 7 Monsters in 4 Groups to be Fried.  
+When invoked, this spell creates a devastating pillar of fire that forms directly in the middle of ones opponents and arches outwards. enveloping all who are caught in the flames .
 
 # Sphere of Flames
-Base Level: 10
-Guilds: Sor
-Required Stats: 20 Int, 21 Wis, 18 Dex
-COMBAT Spell, will cause 10 Monsters in 4 Groups to be Immolated.
-This spell creates a gigantic sphere of fire and hurls it into the midst of ones opponents.
-Once the sphere contacts living matter, it explodes in a immolating blast of fury.
-
+Base Level: 10  
+Guilds: Sor  
+Required Stats: 20 Int, 21 Wis, 18 Dex  
+COMBAT Spell, will cause 10 Monsters in 4 Groups to be Immolated.  
+This spell creates a gigantic sphere of fire and hurls it into the midst of ones opponents. Once the sphere contacts living matter, it explodes in a immolating blast of fury.
 
 # Cold
 After mastering Fire, the Sorcerers guild sought to prevent rivals from having an equaling force
@@ -149,10 +145,10 @@ Created by the Mage's guild for failed attempts at movement, spells of this natu
 cate other specified characters or objects, and aid the caster in orientation when lost.
 
 # Retrieve Soul
-Base Level: 14
-Gui ld s: See, Mag
-Required Stats: 18 Int, 18 Wis, 16 Con, 18 Dex
-NON-COMBAT Spell, removes a character from Rock.
+Base Level: 14  
+Gui ld s: See, Mag  
+Required Stats: 18 Int, 18 Wis, 16 Con, 18 Dex  
+NON-COMBAT Spell, removes a character from Rock.  
 For the times that an unlucky character teleports or wa lks into so lid rock, the only way to retrieve them is with this spell. The caster of the spell must be on the same level that the Rocked character is, or as close as they can get. If the spell is successful, the retrieved character's body will appear at the feet of the caster ready to be carried or resurrected.
 
 ---------------------------------------
@@ -852,34 +848,15 @@ Required Stats: 14 Int, 14 Wis, 14 Con
 NON-COMBAT Spell, informs the caster of what direction they are facing.
 Also useful in helping lost explorers ' find themselves' .
 
+| name | ID | Class | Level | u4 | killEffect | affectMonster | affectGroup | damage1 | damage2 | specialEffect | ReqStr | ReqInt | ReqWis | ReqCon | ReqCha | ReqDex | ReqU7 | resistedBy |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Charm of Opening | 0 | 15 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 30 | 12 | 13 | 13 | 0 | 0 | 13 | 0 |
 
-
-name	
-ID	
-Class	
-Level	
-u4	
-killEffect	
-affectMonster	
-affectGroup	
-damage1	
-damage2	
-specialEffect	
-ReqStr	
-ReqInt	
-ReqWis	
-ReqCon	
-ReqCha	
-ReqDex	
-ReqU7	
-resistedBy
-
-# Charm of Opening	0	15	1	10	0	0	0	0	0	0	30	12	13	13	0	0	13	0
-# Sleep	1	3	1	12	0	11	2	2	10	0	0	0	12	11	0	0	8	0
-# Depth Perception	2	16	3	23	0	0	0	0	0	0	12	0	13	13	13	0	0	0
-# Soul Search	3	16	6	35	0	0	0	0	0	0	14	0	15	14	0	0	12	0
-# Find Direction	4	16	6	45	0	0	0	0	0	0	13	0	14	14	14	0	0	0
-# Retrieve Soul	5	16	14	135	0	0	0	0	0	0	15	0	18	18	16	0	18	0
+| Sleep	1	3	1	12	0	11	2	2	10	0	0	0	12	11	0	0	8	0
+| Depth Perception	2	16	3	23	0	0	0	0	0	0	12	0	13	13	13	0	0	0
+| Soul Search	3	16	6	35	0	0	0	0	0	0	14	0	15	14	0	0	12	0
+| Find Direction	4	16	6	45	0	0	0	0	0	0	13	0	14	14	14	0	0	0
+| Retrieve Soul	5	16	14	135	0	0	0	0	0	0	15	0	18	18	16	0	18	0
 # Protection	6	17	3	14	0	0	0	0	0	0	6	0	11	11	0	11	0	0
 # Shock	7	2	1	10	0	10	2	2	10	0	0	0	12	0	0	0	9	0
 # Nerve Blank	8	6	1	10	0	13	2	2	10	0	100	0	11	7	0	0	0	0
