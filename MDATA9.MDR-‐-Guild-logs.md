@@ -1,3 +1,5 @@
+# TODO
+
 MDATA9.MDR -- Guild Logs file
 
 uint16 = 2 bytes, unsigned
