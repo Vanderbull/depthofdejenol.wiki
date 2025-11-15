@@ -1,3 +1,5 @@
+# TODO
+
 MDATA7.MDR -- guild masters file
 
 Each record in this file is 128 bytes long.
