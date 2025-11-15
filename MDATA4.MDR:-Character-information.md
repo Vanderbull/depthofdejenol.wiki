@@ -1,3 +1,10 @@
+# Development
+Verified version of MDATA4.MDR to be 1.1 and also the basic functionality of the tool is working
+    Header 1 = Version: 1.1
+Everything printed to screen but not translated into csv or other format
+
+---
+
 ﻿    namespace MordorDataLibrary.Models;
 
     [DataRecordLength(StaticValues.Data04RecordLength)]
