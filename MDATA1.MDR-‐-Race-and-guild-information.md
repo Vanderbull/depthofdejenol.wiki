@@ -1,3 +1,5 @@
+Using gamedataconverter to make it into a json file, it need a bit of cleanup and verification
+
 format for mdata 1. (sorry, its C++ data types mostly (except for 'vbstring'- feel free to convert it to whatever you feel is best  
 
 vbstring means 2 bytes of the string length, followed by the string. - eg:  
