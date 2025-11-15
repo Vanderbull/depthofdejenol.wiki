@@ -1,54 +1,36 @@
+# Item converter finished
+
 The first item record starts at offset 0x177 (375), each record is 0x7D (125) bytes long.
 All fields are 16 bit signed Int unless otherwise noted.
 Fields marked as 'UNUSED' always have a value of zero.
 
-Length of name
-Name (text)
-
-After that:
-
-0x00: Item Id
-
-0x02: attack modifier
-
-0x04: defence modifier
-
-0x06: Item Value (32 bit Signed Int)
-
-0x0A: Starting Level for finding
-
-0x0C: Chance of finding
-
-0x0E: Abilitys (bitmask)
-
+    Length of name
+    vbstring Name (text)
+    0x00: Item Id
+    0x02: attack modifier
+    0x04: defence modifier
+    0x06: Item Value (32 bit Signed Int)
+    0x0A: Starting Level for finding
+    0x0C: Chance of finding
+    0x0E: Abilitys (bitmask)
     0x01 = Levitate
     0x02 = Invisible
     0x04 = Protect
     0x08 = See Invisible
     0x10 = Critical Hit
     0x20 = Backstab
-
-0x10: UNUSED
-
-0x12: Swings
-
-0x14: Special items
-
+    0x10: UNUSED
+    0x12: Swings
+    0x14: Special items
     0x01 = Permenant Stat modifier (potions, tomes etc)
     0x0B and 0x0C = Spell point recharge items
     0x0D and 0x0E = Age reducing items
     0xC0 to 0xC9 = Guild Crests
-
-0x16: Spell ID by it's position in mdata2.mdr (go figure)
-
-0x18: ID number of the spell this item can cast (0 = none)
-
-0x1A: Number of 'Charges' for the spell
-
-0x1C: UNUSED
-
-0x1E: Guilds that can use this item (bitmask)
-
+    0x16: Spell ID by it's position in mdata2.mdr (go figure)
+    0x18: ID number of the spell this item can cast (0 = none)
+    0x1A: Number of 'Charges' for the spell
+    0x1C: UNUSED
+    0x1E: Guilds that can use this item (bitmask)
     0x001 = Nomad
     0x002 = Warrior
     0x004 = Paladin
@@ -61,26 +43,17 @@ After that:
     0x200 = Sorcerer
     0x400 = Wizard
     0x800 = Healer
-
-0x20: UNUSED
-
-0x22: Level Scale Factor
-
-0x24: Damage Modifier (32 bit float)
-
-0x28: Alignment (bitmask)
-
+    0x20: UNUSED
+    0x22: Level Scale Factor
+    0x24: Damage Modifier (32 bit float)
+    0x28: Alignment (bitmask)
     0x01 = Unaligned
     0x02 = Good
     0x04 = Neutral
     0x08 = Evil
-
-0x2A: UNUSED
-
-0x2C: Number of hands required
-
-0x2E: Item Class
-
+    0x2A: UNUSED
+    0x2C: Number of hands required
+    0x2E: Item Class
     0x00 = Hands
     0x01 = Dagger
     0x02 = Cross
@@ -116,9 +89,7 @@ After that:
     0x20 = Artifact
     0x21 = Misc Item
     0x22 = Guild Crest
-
-0x30: Resistances granted (bitmask)
-
+    0x30: Resistances granted (bitmask)
     0x001 = Fire res
     0x002 = Cold res
     0x004 = Electrical res
@@ -130,38 +101,24 @@ After that:
     0x100 = Paralysis res
     0x200 = Drain res
     0x400 = Acid res
-
-0x32: UNUSED
-
-0x34: STR required
-0x36: INT required
-0x38: WIS required
-0x3A: CON required
-0x3C: CHA required
-0x3E: DEX required
-
-0x40: UNUSED
-
-0x42: STR modifier
-0x44: INT modifier
-0x46: WIS modifier
-0x48: CON modifier
-0x4A: CHA modifier
-0x4C: DEX modifier
-
-0x4E: UNUSED
-
-0x50: Curse status
-
+    0x32: UNUSED
+    0x34: STR required
+    0x36: INT required
+    0x38: WIS required
+    0x3A: CON required
+    0x3C: CHA required
+    0x3E: DEX required
+    0x40: UNUSED
+    0x42: STR modifier
+    0x44: INT modifier
+    0x46: WIS modifier
+    0x48: CON modifier
+    0x4A: CHA modifier
+    0x4C: DEX modifier
+    0x4E: UNUSED
+    0x50: Curse status
     0x0 = Not Cursed
     0x1 = Cursed
     0x2 = Cursed, will auto-equip
-
-0x52: Spell level for item
-
-    -1 = Casters Spell Level
-
-0x54: Class restricted
-
-    -1 = Yes
-    0 = No
+    0x52: Spell level for item -1 = Casters Spell Level
+    0x54: Class restricted -1 = Yes 0 = No
