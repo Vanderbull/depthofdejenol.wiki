@@ -1,4 +1,6 @@
-﻿namespace MordorDataLibrary.Models;
+﻿# monsterconverter finished
+
+namespace MordorDataLibrary.Models;
 
 [DataRecordLength(StaticValues.Data05RecordLength)]
 [UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
