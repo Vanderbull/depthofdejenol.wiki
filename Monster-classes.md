@@ -1,4 +1,4 @@
-   Humanoid
+    Humanoid
     Caster (Mage-class Monster)
     Thief
     Animal
