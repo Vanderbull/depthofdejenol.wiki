@@ -2,6 +2,7 @@ Mdata11 data format (Map File)
 
 Each record is 20 bytes wide.  
 
+[Data types](url)
 Meaning of datatypes used:  
 Word : unsigned integer, 2 bytes wide  
 LongWord : unsigned integer, 4 bytes wide  
