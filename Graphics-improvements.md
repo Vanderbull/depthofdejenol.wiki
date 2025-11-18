@@ -1,4 +1,5 @@
 <img width="130" height="130" alt="rotator" src="https://github.com/user-attachments/assets/95805bc4-06f2-49e1-b0e1-54146def2417" />
+<img width="130" height="130" alt="Gemini_Generated_Image_3yyqwo3yyqwo3yyq" src="https://github.com/user-attachments/assets/de2cfb0c-7cc1-4411-9d5c-05e541e66287" />
 
 
  how do i keep a 13x13 pixel png from not becoming blurry when scaled up
