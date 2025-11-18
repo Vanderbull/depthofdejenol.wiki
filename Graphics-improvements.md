@@ -2,6 +2,11 @@
 <img width="130" height="130" alt="Gemini_Generated_Image_3yyqwo3yyqwo3yyq" src="https://github.com/user-attachments/assets/de2cfb0c-7cc1-4411-9d5c-05e541e66287" />
 
 
+<img width="130" height="130" alt="teleporter" src="https://github.com/user-attachments/assets/42d19681-6e71-4020-aef4-d95405aab414" />
+<img width="130" height="130" alt="Gemini_Generated_Image_xn5fqzxn5fqzxn5f" src="https://github.com/user-attachments/assets/69c6d7f2-8406-4248-acd0-9f5d5bdcfbec" />
+
+
+
  how do i keep a 13x13 pixel png from not becoming blurry when scaled up
 
 This is a common issue when scaling up very small, pixel-art images. To keep a 13x13 pixel PNG from becoming blurry when scaled up, you need to use a "Nearest Neighbor" resampling method.
