@@ -1,0 +1,2 @@
+Tile/Feature	Description	Effect on Party/Gameplay
+Fog Square	A tile that, when stepped on, fills the immediate area with a dense fog (sometimes called Mist). This effect is purely visual and navigational.	The fog completely obscures your view, often preventing the automap from functioning while you are on the square or adjacent to it. This is used by the game designers to increase navigational difficulty, particularly when combined with Spin Tiles or other confusing architecture. It forces players to rely more heavily on the Light or Wizardry spells, or manual mapping.
