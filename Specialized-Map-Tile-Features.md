@@ -11,3 +11,13 @@ Lairs (Colored) | A large room or set of rooms where the "Laired Monster" (a min
 Warp Tile | A rare tile that often teleports the party to a dangerous, randomized location on a different level, or even traps them in a small, dangerous rock-surrounded area. | Generally dangerous and unpredictable. Can be used to skip levels but carries high risk.
 
 </div></div></table-block></response-element></div></div>
+
+antimagic
+extinguisher
+fog
+pit
+rotator
+stud
+chute
+teleport
+water
