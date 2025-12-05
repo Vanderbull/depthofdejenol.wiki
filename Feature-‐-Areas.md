@@ -1,0 +1,7 @@
+Feature/Area	Description	Effect/Purpose
+Lairs (Colored)	Specific rooms on the map marked by a unique color (e.g., Orange, Blue, Pink).	They contain unique "laired" monsters or bosses (like the Goblin Lord, Dwarf Lord, or Minotaur) that often drop valuable, powerful, or quest-related gear and items.
+Stairways/Chutes	Connect different levels of the dungeon. Chutes are typically one-way trips down.	Allow passage to deeper levels of the dungeon.
+Teleporters	Specific squares that instantly move the party to another location, often on a different level.	Used for travel, sometimes required to reach deeper levels (Level 8, for example, is noted to only be reachable by chutes and teleporters).
+Alcoves	Small, interactive spaces, sometimes used for quests.	Often where players must deposit specific items (like potions or ingredients) to complete quests and receive rewards.
+Stud Squares	Rooms that have a chance to spawn monsters from lower levels than the one you are currently on.	Provides an ongoing source of varied monster encounters and experience.
+Cities/Towns	Safe areas (like Marlith) outside the dungeon proper.	Used for resting, selling loot, buying supplies, training characters, and managing your party.
