@@ -1,0 +1,1 @@
+so you cant load dead players and there location must be documented in the save file so when asking to raise a character it dont show the save files with living characters.
