@@ -31,5 +31,6 @@ bank
 
 <img width="962" height="1024" alt="image" src="https://github.com/user-attachments/assets/f75a497d-2781-4223-a29b-70f4ce636d67" />
 
+<img width="1024" height="490" alt="image" src="https://github.com/user-attachments/assets/0fe381de-f3f7-4e69-9d35-b7d9db716585" />
 
 
