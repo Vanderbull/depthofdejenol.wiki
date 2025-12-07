@@ -15,3 +15,8 @@
 
 <img width="552" height="433" alt="image" src="https://github.com/user-attachments/assets/bd898791-6bb0-4fba-82c0-69a3eeeec68d" />
 <img width="1024" height="796" alt="image" src="https://github.com/user-attachments/assets/9259460d-0174-494e-98b6-0d546b984b2b" />
+GNOME
+<img width="181" height="166" alt="image" src="https://github.com/user-attachments/assets/bb257b9b-2500-42f2-acd7-db4faa7f4caa" />
+<img width="1024" height="962" alt="image" src="https://github.com/user-attachments/assets/e35c6455-f138-4600-b469-133dd2f6ac10" />
+
+
