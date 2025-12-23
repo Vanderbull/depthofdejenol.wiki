@@ -1,3 +1,49 @@
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+
+# The value 2432.42 is the coefficient for the 'att' (attack) variable.
+# It was derived by performing a Linear Regression analysis on the 
+# sample monster names/prices provided and their corresponding stats 
+# found in MDATA5.csv.
+
+# Load data
+df = pd.read_csv('MDATA5.csv')
+
+# Sum resistances to create a single feature
+res_cols = [col for col in df.columns if col.startswith('Res')]
+df['ResSum'] = df[res_cols].sum(axis=1)
+
+# Training data from provided samples
+user_prices = {
+    "Kobold": 49216,
+    "Orc": 169993,
+    "Clean-Up": 272431,
+    "Black Bear": 75000,
+    "Giant Owl": 70421,
+    "Giant Spider": 109163,
+    "Giant Centipede": 107871,
+    "Zombie": 223007,
+    "Footpad": 37471,
+    "Gredlan Rogue": 57586
+}
+
+# Filter CSV for matching monsters
+samples = df[df['name'].isin(user_prices.keys())].copy()
+samples['Price'] = samples['name'].map(user_prices)
+
+# Define features (X) and target (y)
+X = samples[['att', 'def', 'hits', 'ResSum']]
+y = samples['Price']
+
+# Fit the model
+model = LinearRegression()
+model.fit(X, y)
+
+# model.coef_ contains [att_weight, def_weight, hits_weight, res_weight]
+# model.coef_[0] ≈ 2432.42
+print(f"Attack Coefficient: {model.coef_[0]}")
+
+
 def calculate_companion_price(att, defense, hits, resistances):
     """
     Formula derived via linear regression from provided sample prices:
