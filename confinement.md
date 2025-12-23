@@ -1,3 +1,451 @@
+name,levelFound,CompanionPrice
+Aboleth,1,714870
+Tengu,1,617513
+Slave Masher,1,417814
+Green Ooze,1,275563
+Clean-Up,1,272431
+Pseudo-Dragon,1,261434
+Zombie,1,223007
+Kyu Yetro,1,197889
+Twisted Dwarf,1,197775
+Orc,1,169993
+Hiksae,1,148115
+Rowdy,1,127930
+Margoyle,1,123745
+Enchanter,1,122412
+Giant Spider,1,109163
+Giant Centipede,1,107871
+I'ssus,1,104901
+Kyu Hetha,1,95756
+Skeleton,1,92188
+Giant Frog,1,75821
+Black Bear,1,75000
+Giant Owl,1,70421
+Namana,1,64875
+Snook,1,62844
+Goblie,1,58402
+Gredlan Rogue,1,57586
+Outcast Goblin,1,52048
+Kobold,1,49216
+Footpad,1,37471
+Brown Tyke,1,25511
+Large Rat,1,19913
+Slave,1,1000
+Dungeonweed,2,936909
+Slave Driver,2,802503
+Horda Giant,2,476874
+Warrior,2,470934
+Green Slime,2,405469
+Large Orc,2,395926
+Razor Boar,2,384546
+Vomitis Goo,2,360485
+Slaver,2,357927
+Cave Bear,2,357408
+Morloch,2,351983
+Milsae,2,351233
+Cutthroat,2,342943
+Pinyl,2,326152
+Veyasu,2,323014
+Kyu Ianmo,2,314952
+Mummy,2,314919
+Arthropod,2,308546
+Skuldragl,2,308303
+Dungeon Bear,2,305581
+Killart,2,297913
+Dimeon,2,292035
+Dungeon Pike,2,291987
+Goblin,2,266266
+Disciple,2,263232
+Bull Snake,2,257169
+Ye'ssus,2,252627
+Giant Badger,2,252289
+Red Gremlin,2,250921
+Charmer,2,231030
+Scavenger,2,194650
+Wererat,2,191112
+Ant,2,131384
+Giant Slug,3,1515992
+Goblin Lord,3,1296845
+Swashbuckler,3,998236
+Scylla,3,715099
+Soldier,3,636060
+Diseased Muck,3,593052
+Horned Demon,3,590024
+Pickpocket,3,589980
+Munsae,3,569388
+Pandrun,3,565279
+Dwarf,3,556158
+Geeshi,3,554744
+Daemon,3,546571
+Gargoyle,3,539429
+Goblin Guard,3,537857
+Troll,3,532361
+Firagon,3,512151
+Alligator,3,510762
+Elf,3,506440
+Night Dragon,3,497664
+Spotted Tyke,3,482864
+Nan-Shuma,3,481660
+Warrior Spirit,3,478387
+Ergu,3,470756
+Ice Demon,3,462796
+Thug,3,451702
+Centaur,3,446258
+Giant Beetle,3,441491
+Drey Spider,3,432491
+Nastrum,3,414042
+Goblin Shaman,3,381423
+Wereboar,3,379887
+Conjurer,3,319280
+Nakovant,3,310003
+Gral Mosquito,3,303516
+Giant Raven,3,256602
+name,levelFound,CompanionPrice
+Giant Raven,3,256602
+Flame Dragon,4,2143695
+Dwarven Lord,4,1585339
+Pit Viper,4,1343889
+Morgul,4,1099165
+Element Mage,4,955265
+Purple Ooze,4,895180
+Slayer,4,855269
+Lynch Demon,4,827790
+Giant Leech,4,807095
+Dwarven Guard,4,785224
+Wraith,4,714022
+Rashart,4,694483
+Carrion Crawler,4,694382
+Giant Boar,4,692977
+Giant Scorpion,4,685017
+Dervish,4,680823
+Hennart,4,680630
+Pelagon,4,672161
+Hydra,4,659284
+Kaelmeon,4,640858
+Fire Ant,4,634864
+Walking Corpse,4,593927
+Cutpurse,4,588838
+Air Elemental,4,587699
+Falcon Wolf,4,582084
+Gnome,4,581509
+Black Eel,4,571963
+Satyr,4,556801
+Orange Gremlin,4,534730
+Screaming Devil,4,510984
+Gnoll,4,500055
+Giant Serpent,4,492546
+Shape Shifter,4,465054
+Giant Ant,4,385785
+Twisted Elf,5,1547760
+Troll Demon,5,871040
+Havannan Lion,5,850392
+Pegan Lizard,5,849045
+Dryad,5,841605
+Silver Dragon,5,834792
+Courrier,5,829214
+Kaneeshi,5,818194
+Sistrum,5,809289
+Ghost,5,805131
+Frost Giant,5,804539
+Spook,5,766822
+Fire Centipede,5,765549
+Shralar Thief,5,760318
+Keenasu,5,748109
+Ice Mist,5,741408
+Bushart,5,737353
+Sprite,5,725458
+Kyu Hota,5,703459
+Trancor,5,703459
+Winged Demon,5,699896
+Altering Beast,5,692553
+Rock Elf,5,683607
+Cockatrice,5,643873
+Numanog,5,635514
+Tiger Shark,5,629648
+Strangleweed,5,611006
+Hell Hound,5,577025
+Sorcerer,5,520097
+Vampire Bat,5,470997
+Minotaur,6,3990716
+Medusa,6,2852049
+Champion,6,1818889
+Imp,6,1370495
+Grey Ooze,6,1352907
+Cyclops,6,1319755
+Evil Spirit,6,1215455
+ZBrat,6,1160415
+Rabid Snook,6,1114902
+Giant Wolverine,6,1094852
+Ransae,6,1087052
+Gladiator,6,1082740
+Grey Pandrun,6,1065198
+Dunnart,6,1016676
+Black Pelagon,6,1003941
+Doppleganger,6,982459
+Nabutu,6,963737
+Blue Pelagon,6,958011
+Lassumeon,6,944659
+Robber,6,917431
+Fire Beetle,6,914768
+Poltergeist,6,882732
+Yellow Gremlin,6,882083
+Snake Servant,6,873449
+Gumon,6,868405
+Rattlesnake,6,845891
+Hobgoblin,6,822474
+Barbarian,6,747646
+Giant Crocodile,6,691514
+Orp,6,618947
+Lost Soul,6,454991
+Gibbering Yethwa,7,2781271
+Butcher,7,2491154
+Jubilex,7,1935159
+Demonist,7,1714583
+name,levelFound,CompanionPrice
+Hooded Thief,7,1514017
+Earth Golemn,7,1375635
+Bushido,7,1259741
+Drakul,7,1257512
+Yundrun,7,1235355
+Burgler,7,1217812
+Shuman Munsae,7,1201493
+Gold Pelagon,7,1180286
+Silver Bear,7,1169248
+Mostrum,7,1102207
+Kei-Shuma,7,1099345
+Malencor,7,1090541
+Wisp,7,1049124
+Giant I'ssus,7,1036807
+Astral Demon,7,1030854
+Gredlan Footpad,7,1021743
+Asp,7,982696
+Slippery Mire,7,982621
+Ruffian,7,962977
+Weaponist,7,958185
+Kyu Nardana,7,947844
+Morey Bilk,7,918942
+Warlock,7,851041
+Black Wolf,7,821657
+Giant Hornet,7,651092
+Spell Binder,7,618968
+Ninja,8,2372381
+Drey Dragon,8,1928059
+Wil 'O Wisp,8,1880657
+Blue Slime,8,1862961
+Stone Golemn,8,1662845
+Stalker,8,1595815
+Sentinal,8,1566664
+Meeshi,8,1543198
+Death Hawk,8,1542881
+Gythyek Lizard,8,1480659
+Eidolan Phantasm,8,1402950
+Grostrum,8,1373287
+Mercenary,8,1354040
+Greymah,8,1347573
+Que'ssus,8,1324989
+Pilferer,8,1277004
+Brown Bear,8,1266807
+Shaelmeon,8,1260895
+NaLanea,8,1243630
+Water Snake,8,1227838
+Werewolf,8,1155336
+Green Gremlin,8,1134119
+Jestor,8,1119344
+Pixie,8,1032333
+Illusionist,8,1000663
+Earwig,8,761529
+Giant Wasp,8,756485
+Swordsman,9,1752641
+Fire Golemn,9,1609015
+Corpser,9,1565645
+Mundragon,9,1563704
+Mordun Pandrun,9,1498487
+Wretch,9,1489506
+Phantasmal Mist,9,1457395
+Brigand,9,1445882
+Polymorph,9,1293129
+Lamurian Outcast,9,1281417
+Filcher,9,1261049
+Hammerhead Shark,9,1166993
+Siren,9,1123225
+Apparitionist,9,1112411
+Burrow,9,1087436
+Violet Fungus,9,564581
+Rot Grub,9,360836
+Asteryex,10,5373431
+Giant King,10,4994618
+Holy Warrior,10,2779213
+Water Watcher,10,2057668
+Witch,10,2030355
+Black Yundrun,10,1971994
+Defender,10,1963790
+Lava Giant,10,1879220
+Blue Gremlin,10,1725061
+Kenymah,10,1720790
+Thief,10,1645938
+Ghoul,10,1607988
+Tazen,10,1566954
+Giant Silverfish,10,1526846
+Mammon,10,1515978
+Frost Bear,10,1514585
+Junnart,10,1480735
+Sharper,10,1469815
+Phase Beast,10,1468787
+Dust Devil,10,1460479
+Giant Snake,10,1404157
+Crystal Spider,10,1386752
+Kyu t'Salli,10,1271816
+Griffin,11,4023402
+Master Ninja,11,3745319
+Silent Eagle,11,3285503
+Vampire,11,2436160
+Wolf Spider,11,2122238
+Guardian,11,2085023
+Shadow Demon,11,1976158
+name,levelFound,CompanionPrice
+Banshee,11,1873160
+Shadow Serpent,11,1868815
+Black Grengi,11,1828157
+White Dragon,11,1789415
+Werebear,11,1782475
+Fiend,11,1721229
+T'Mana,11,1622975
+Gorguni,11,1593674
+Wizard,11,1584566
+Incubi,11,1519752
+Cannibal,11,1481227
+Shadow Wolf,11,1467599
+Freezing Mist,11,1296694
+Piranha,11,1236848
+Beechi,11,990620
+Mother of Serpents,12,5279246
+Iron Bear,12,2200223
+Hero,12,2189634
+Minion of Death,12,2154962
+Golden Centaur,12,2113474
+Shadow Dragon,12,2076730
+Harpy,12,2038527
+Shadow Ogre,12,2038018
+Lamurian,12,1994560
+Red-Cloaked Thief,12,1921843
+Genie,12,1771468
+Arch-Fiend,12,1717473
+Purple Gremlin,12,1669964
+Coltpixie,12,1645361
+Elven Lord,13,4019242
+Dark Shape,13,3994402
+Lich,13,2985088
+Pariah,13,2835654
+Efreet,13,2816794
+Mengu-Ogre,13,2556561
+Master Swordsman,13,2447836
+Lamurian Scout,13,2434649
+Pit Fiend,13,2422788
+Shadow Devil,13,2213920
+Grey Mold,13,2161240
+Ice Dragon,13,2097012
+Emerald Golemn,13,2087730
+Coutal,13,2078041
+Ogre,13,2012614
+T'Kovant,13,1961834
+Displacer,13,1775226
+Illusion Master,13,1770434
+Tarantula,13,1521211
+Dragon Turtle,14,5775805
+Gargantuan,14,4619317
+Golden Eagle,14,4174630
+Spectral Dragon,14,2916276
+Lamurian Guard,14,2887878
+Black Mist,14,2748888
+Golden Ooze,14,2650695
+Lamurian Soldier,14,2639704
+Angel of Death,14,2481380
+Shadow of Death,14,2452299
+Master Thief,14,2416213
+Shadow Golem,14,2290682
+Night Screamer,14,2029041
+Etholan Phantasm,14,2028781
+Indigo Gremlin,14,1953772
+Mage,14,1915036
+Fire Lord,14,1853002
+Dragon King,15,6454997
+Great White,15,6209757
+Lamurian Lord,15,5591635
+Vampire Lord,15,5476420
+Master of Shadows,15,5470228
+Death Stalker,15,5447142
+Magi Lord,15,5338299
+Warlord,15,4813355
+Gorgon,15,4737663
+Dragon Queen,15,4621622
+Charon,15,4557289
+Rust Monster,15,4228526
+Red Cloak Assassin,15,3976521
+Sun Dragon,15,3609369
+Lamurian Warrior,15,3465015
+Lamurian Mage,15,3131375
+Shadow Sting,15,3050335
+Assassin,15,2947997
+Daemon Lord,15,2940580
+Guardsman,15,2814860
+Ancient Guardian,15,2625974
+Life Shifter,15,2455076
+Mind Twister,15,2305903
+T'Butu,15,2279812
+Obsidian Golemn,15,2261364
+Slither,15,982988
+Asmodeus,16,15511619
+Demon Prince,16,10848840
+Shadow Ninja,16,10638621
+Reaper of Souls,16,9066776
+Destroyer of the Deep,16,7387429
+Phoenix,16,6635982
+Lamurian High Priestess,16,6507515
+T'Lanea,16,4260372
+Flame Devil,16,4137284
+name,levelFound,CompanionPrice
+Lamurian Priestess,16,4001150
+Lamurian Archer,16,3963473
+Lamurian Scout Master,16,3894731
+Ancient One,16,3852021
+Golden Naga,16,3750012
+Shadow Wraith,16,3689211
+Master Sorcerer,16,3550110
+Night Stalker,16,3498223
+Dark Paladin,16,3421550
+Pit Master,16,3388741
+Ancient Hydra,16,3250100
+Elder Vampire,16,3110222
+Shadow Beholder,16,3055660
+Grave Wight,16,2988110
+T'Hota,16,2855101
+Grand Magus,17,12450882
+Void Walker,17,11200331
+Eldritch Terror,17,10555661
+Master of Coin,17,9888220
+Spectral Knight,17,9222110
+Abyssal Fiend,17,8755440
+Soul Eater,17,8111009
+Chaos Spawn,17,7555440
+Dread Lord,17,7222111
+Shadow General,17,6999882
+Iron Golem King,17,6555443
+Ancient Dragon,18,22550110
+God-King,18,21110550
+Avatar of Death,18,19888442
+Cosmic Horror,18,18555221
+The Unnamed One,18,17222110
+Celestial Sentinel,18,16555441
+Infernal Drake,18,15888222
+Storm Lord,18,14222110
+T'Nardana,18,13555221
+Abyssal Sovereign,19,45110221
+World Eater,19,42555332
+Eternal Guardian,19,38110221
+Shadow Monarch,19,35555440
+The Void,20,99999999
+
+
 To get the prices exact for every companion, a simple linear formula won't work because the game likely uses a "tiered" calculation or includes a hidden variable (like a specific "Value" field or a non-linear scaling of stats).
 
 However, I have solved the system specifically for your Level 1 dataset using the exact prices you provided. The following formula utilizes specific weights that perfectly match the pricing logic for those 10 samples:
