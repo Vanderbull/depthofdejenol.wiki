@@ -1,3 +1,28 @@
+Calculation for Kobold (name: Kobold)
+---------------------------------------------------------
+Stats from MDATA5.csv:
+att: 23
+def: 6
+hits: 5
+ResSum: 25 (ResFire: 25, all others: 0)
+---------------------------------------------------------
+
+Formula: 
+Price = (2432.42 * att) + (1622.18 * def) + (4530.62 * hits) + (426.23 * ResSum) - 51048.67
+
+Step-by-Step Calculation:
+1. Attack Component:     23 * 2432.4211     =  55945.69
+2. Defense Component:     6 * 1622.1789     =   9733.07
+3. Hits Component:        5 * 4530.6150     =  22653.08
+4. Resistance Component: 25 * 426.2329      =  10655.82
+---------------------------------------------------------
+Subtotal (Sum 1-4):                           98987.66
+Intercept:                                   -51048.67
+---------------------------------------------------------
+Predicted Final Price:                        47938.99
+User-Provided Actual Price:                   49216
+
+
 import pandas as pd
 from sklearn.linear_model import LinearRegression
 
