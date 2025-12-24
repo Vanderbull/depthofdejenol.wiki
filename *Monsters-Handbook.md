@@ -1,4 +1,3 @@
-# Monsters Handbook
 1. Basic Identity & Visuals
 	- **name:** The display name of the monster (e.g., "Goblin Thief").
 	id: The unique numerical identifier for this specific monster entry in the database.
