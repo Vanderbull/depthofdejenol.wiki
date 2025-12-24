@@ -1,118 +1,160 @@
-name  
-att  
-def  
-id  
-hits  
-numGroups  	
-picID	  
-lockedChance  	
-levelFound	  
-ResFire	  
-ResCold	  
-ResElectric  	
-ResMind	  
-ResPoison	  
-ResDisease	  
-ResMagic	  
-ResPhysical	  
-ResWeapon	  
-ResSpell	  
-ResSpecial	  
-specialPropertyFlags  	
-specialAttackFlags	  
-spellFlags	  
-chance	  
-boxChance0  	
-boxChance1	  
-boxChance2	  
-alignment	  
-ingroup	  
-goldFactor  	
-trapFlags	  
-guildlevel	  
-StatStr	  
-StatInt	  
-StatWis	  
-StatCon	  
-StatCha	  
-StatDex	  
-type	  
-damageMod	  
-companionType	  
-companionSpawnMode  	
-companionID	  
-Item0	  
-Item1	  
-Item2	  
-Item3	  
-Item4	  
-Item5	  
-Item6	  
-Item7	  
-Item8	  
-Item9	  
-subtype	  
-companionSubtype  	
-deleted	  
-unknown  
+# 1. Basic Identity & Visuals
 
+    name: The display name of the monster (e.g., "Goblin Thief").
+
+    id: The unique numerical identifier for this specific monster entry in the database.
+
+    picID: A reference index to the image file or sprite sheet used to render the monster’s appearance.
+
+    type / subtype: Categorical labels (e.g., Undead, Animal, Demon). These often interact with "Slayer" weapon bonuses or specific spells.
+
+    deleted: A boolean flag (usually 0 or 1) used by editors or the engine to mark a record as inactive without removing it from the database entirely.
+
+    unknown: A placeholder for padding or deprecated data not currently used by the logic engine.
+
+# 2. Combat Statistics
+
+    att (Attack): Determines the monster's accuracy and likelihood of landing a hit on a player.
+
+    def (Defense): The monster's Armor Class or evasion; determines how hard it is for the player to hit them.
+
+    hits (Hit Points): The amount of health the monster has.
+
+    damageMod: A multiplier or flat bonus applied to the monster's base damage rolls to scale difficulty.
+
+    alignment: Determines if the monster is Good, Neutral, or Evil. This can affect how certain spells (like "Dispel Evil") or party members interact with them.
+
+# 3. Spawning & Encounters
+
+    numGroups: The maximum number of distinct monster groups that can appear in a single encounter.
+
+    ingroup: The range or number of individual monsters of this type that appear within a single group (e.g., 1–4).
+
+    levelFound: The dungeon floor or player level range where this monster is eligible to spawn.
+
+    chance: The weighted probability of this monster being selected during a random encounter check.
+
+# 4. Resistances (Elemental & Type)
+
+These values represent the percentage or flat reduction applied to incoming damage/effects of that type.
+
+    ResFire / ResCold / ResElectric: Resistance to elemental magic.
+
+    ResMind: Resistance to charms, sleep, or confusion.
+
+    ResPoison / ResDisease: Resistance to status-inflicting debuffs.
+
+    ResMagic / ResSpell: General resistance to being targeted by magic or magical damage.
+
+    ResPhysical / ResWeapon: Resistance to standard melee or ranged physical attacks.
+
+    ResSpecial: Resistance to unique abilities (like breath weapons or gaze attacks).
+
+# 5. Ability & Behavior Flags
+
+These are often "bitmasks" where a single number represents multiple toggled abilities.
+
+    specialPropertyFlags: Passive traits (e.g., "Can See Invisible," "Regenerates," "Immune to Criticals").
+
+    specialAttackFlags: On-hit effects (e.g., "Drains Level," "Paralyzes on hit," "Critical Hit").
+
+    spellFlags: Determines which spell lists or specific spells the monster is capable of casting.
+
+    trapFlags: If the monster is guarding a chest, this defines what kind of traps are likely to be present.
+
+# 6. Attributes (Ability Scores)
+
+Similar to player stats, these often influence saving throws or secondary calculations:
+
+    StatStr (Strength), StatInt (Intelligence), StatWis (Wisdom), StatCon (Constitution), StatCha (Charisma), StatDex (Dexterity).
+
+# 7. Loot & Economy
+
+    goldFactor: A multiplier for the amount of gold dropped upon death.
+
+    Item0 through Item9: Slots for potential loot drops. These usually contain Item IDs that the monster has a chance to carry.
+
+    boxChance0 / 1 / 2: The probability that the monster will drop a treasure chest of a specific tier (0 being common, 2 being rare).
+
+    lockedChance: The probability that any dropped chest will be locked.
+
+    guildlevel: Potentially used for XP calculation or related to the player's guild progression requirements to hunt this creature.
+
+# 8. Companions (Social Spawning)
+
+These keys handle "Summoned" or "Social" monsters that appear alongside the main monster.
+
+    companionType / companionSubtype: The category of monster that can spawn as a bodyguard.
+
+    companionID: The specific ID of the monster that always accompanies this one (e.g., a "King" always spawning with "Guards").
+
+    companionSpawnMode: Logic for how they appear (e.g., "Always," "Percentage Chance," or "Only if space permits").
+
+# Order of values in data file
+name	att	def	id	hits	numGroups	picID	lockedChance	levelFound	ResFire	ResCold	ResElectric	ResMind	ResPoison	ResDisease	ResMagic	ResPhysical	ResWeapon	ResSpell	ResSpecial	specialPropertyFlags	specialAttackFlags	spellFlags	chance	boxChance0	boxChance1	boxChance2	alignment	ingroup	goldFactor	trapFlags	guildlevel	StatStr	StatInt	StatWis	StatCon	StatCha	StatDex	type	damageMod	companionType	companionSpawnMode	companionID	Item0	Item1	Item2	Item3	Item4	Item5	Item6	Item7	Item8	Item9	subtype	companionSubtype	deleted	unknown
+
+name | att | def | id | hits | numGroups | picID | locked | Chance | levelFound | ResFire | ResCold | ResElectric | ResMind | ResPoison | ResDisease | ResMagic | ResPhysical | ResWeapon | ResSpell | ResSpecial | specialPropertyFlags | specialAttackFlags | spellFlags | chance | boxChance0 | boxChance1 | boxChance2 | alignment | ingroup | goldFactor | trapFlags | guild | level | StatStr | StatInt | StatWis | StatCon | StatCha | StatDex | type | damageMod | companionType | companionSpawnMode | companionID | Item0 | Item1 | Item2 | Item3 | Item4 | Item5 | Item6 | Item7 | Item8 | Item9 | subtype | companionSubtype | deleted | unknown
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+EntityName | 10 | 5 | 001 | 100 | 1 | 42 | 0 | 50 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0x0 | 0x0 | 0x0 | 100 | 10 | 5 | 1 | 0 | 1 | 1.5 | 0 | 1 | 5 | 15 | 10 | 10 | 12 | 10 | 14 | 1 | 1.0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+# Shadow wold
 name: Shadow Wolf  
-att: 173  
-142  
-354  
-161  
-4  
-28  
-20  
-11  
-0  
-0  
-0  
-0  
-25  
-25  
-0  
-0  
-15  
-25  
-0  
-0  
-3  
-3  
-0  
-15  
-0  
-24  
-23  
-2  
-3  
-4  
-31  
-97  
-20  
-0  
-0  
-17  
-0  
-18  
-7  
-1  
-7  
-3  
-0  
-11  
-13  
-30  
-27  
-11  
-27  
-14  
-4  
-9  
-31  
-18  
-18  
-3  
+    att: 173  
+    142  
+    354  
+    161  
+      4  
+     28  
+     20  
+     11  
+      0  
+      0  
+      0  
+      0  
+     25  
+     25  
+      0  
+      0  
+     15  
+     25  
+      0  
+      0  
+      3   
+      3  
+      0  
+     15  
+      0  
+     24  
+     23  
+      2  
+      3  
+      4  
+     31  
+     97  
+     20  
+      0  
+      0  
+     17  
+      0  
+     18   
+      7  
+      1  
+      7  
+      3  
+      0  
+     11  
+     13  
+     30  
+     27  
+     11  
+     27  
+     14  
+      4  
+      9  
+     31  
+     18  
+     18  
+      3  
 # Iron Bear	265	312	233	210	1	5	20	12	35	0	35	20	0	50	0	0	0	0	0	0	16	0	0	50	15	10	5	1	2	4	31	105	21	0	0	17	0	18	7	1	7	0	0	1	16	5	4	1	15	23	6	-1	29	16	16	2
 Golden Eagle	555	312	251	400	2	18	20	14	0	50	35	0	0	0	0	0	0	100	0	0	1	1024	0	3	45	30	20	1	6	5	31	135	38	0	0	20	0	20	7	1	7	3	0	16	27	3	19	22	9	1	14	17	26	17	17	1
 Death Stalker	800	188	257	490	2	39	20	15	0	50	50	80	0	50	0	0	45	0	25	0	0	3072	0	42	45	25	10	2	1	4	31	250	21	0	0	12	0	25	7	1	7	190	100	16	8	3	11	15	8	20	15	22	16	49	49	3
