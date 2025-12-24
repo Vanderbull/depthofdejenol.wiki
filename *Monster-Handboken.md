@@ -1,3 +1,12 @@
+# Monsters Handbook
+1. Basic Identity & Visuals
+	- **name:** The display name of the monster (e.g., "Goblin Thief").
+	id: The unique numerical identifier for this specific monster entry in the database.
+	- **picID:** A reference index to the image file or sprite sheet used to render the monster’s appearance.
+	- **type / subtype:** Categorical labels (e.g., Undead, Animal, Demon). These often interact with "Slayer" weapon bonuses or specific spells.
+	- **deleted:** A boolean flag (usually 0 or 1) used by editors or the engine to mark a record as inactive without removing it from the database entirely.
+	- **unknown:** A placeholder for padding or deprecated data not currently used by the logic engine.
+
 # 1. Basic Identity & Visuals
 
     name: The display name of the monster (e.g., "Goblin Thief").
