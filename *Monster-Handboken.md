@@ -98,9 +98,13 @@ name | att | def | id | hits | numGroups | picID | locked | Chance | levelFound 
 EntityName | 10 | 5 | 001 | 100 | 1 | 42 | 0 | 50 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0x0 | 0x0 | 0x0 | 100 | 10 | 5 | 1 | 0 | 1 | 1.5 | 0 | 1 | 5 | 15 | 10 | 10 | 12 | 10 | 14 | 1 | 1.0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
 
 # Shadow wold
-name: Shadow Wolf  
-    att: 173  
-    142  
+| Name | Attack | Defence |
+| :--- | :--- | :--- |
+| Shadow Wolf | 173 | 142 |
+
+Shadow Wolf  
+173  
+142  
     354  
     161  
       4  
