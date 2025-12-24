@@ -1,74 +1,60 @@
-1. Basic Identity & Visuals
-	- **name:** The display name of the monster (e.g., "Goblin Thief").
-	id: The unique numerical identifier for this specific monster entry in the database.
-	- **picID:** A reference index to the image file or sprite sheet used to render the monster’s appearance.
-	- **type / subtype:** Categorical labels (e.g., Undead, Animal, Demon). These often interact with "Slayer" weapon bonuses or specific spells.
-	- **deleted:** A boolean flag (usually 0 or 1) used by editors or the engine to mark a record as inactive without removing it from the database entirely.
-	- **unknown:** A placeholder for padding or deprecated data not currently used by the logic engine.
-
 # 1. Basic Identity & Visuals
-
-    name: The display name of the monster (e.g., "Goblin Thief").
-
-    id: The unique numerical identifier for this specific monster entry in the database.
-
-    picID: A reference index to the image file or sprite sheet used to render the monster’s appearance.
-
-    type / subtype: Categorical labels (e.g., Undead, Animal, Demon). These often interact with "Slayer" weapon bonuses or specific spells.
-
-    deleted: A boolean flag (usually 0 or 1) used by editors or the engine to mark a record as inactive without removing it from the database entirely.
-
-    unknown: A placeholder for padding or deprecated data not currently used by the logic engine.
+* **name:** The display name of the monster (e.g., "Goblin Thief").
+* **id:** The unique numerical identifier for this specific monster entry in the database.
+* **picID:** A reference index to the image file or sprite sheet used to render the monster’s appearance.
+* **type / subtype:** Categorical labels (e.g., Undead, Animal, Demon). These often interact with "Slayer" weapon bonuses or specific spells.
+* **deleted:** A boolean flag (usually 0 or 1) used by editors or the engine to mark a record as inactive without removing it from the database entirely.
+* **unknown:** A placeholder for padding or deprecated data not currently used by the logic engine.
 
 # 2. Combat Statistics
 
-    att (Attack): Determines the monster's accuracy and likelihood of landing a hit on a player.
+* **att (Attack):** Determines the monster's accuracy and likelihood of landing a hit on a player.
 
-    def (Defense): The monster's Armor Class or evasion; determines how hard it is for the player to hit them.
+* **def (Defense):** The monster's Armor Class or evasion; determines how hard it is for the player to hit them.
 
-    hits (Hit Points): The amount of health the monster has.
+* **hits (Hit Points):** The amount of health the monster has.
 
-    damageMod: A multiplier or flat bonus applied to the monster's base damage rolls to scale difficulty.
+* **damageMod:** A multiplier or flat bonus applied to the monster's base damage rolls to scale difficulty.
 
-    alignment: Determines if the monster is Good, Neutral, or Evil. This can affect how certain spells (like "Dispel Evil") or party members interact with them.
+* **alignment:** Determines if the monster is Good, Neutral, or Evil. This can affect how certain spells (like "Dispel Evil") or party members interact with them.
 
 # 3. Spawning & Encounters
 
-    numGroups: The maximum number of distinct monster groups that can appear in a single encounter.
+* **numGroups:** The maximum number of distinct monster groups that can appear in a single encounter.
 
-    ingroup: The range or number of individual monsters of this type that appear within a single group (e.g., 1–4).
+* **ingroup:** The range or number of individual monsters of this type that appear within a single group (e.g., 1–4).
 
-    levelFound: The dungeon floor or player level range where this monster is eligible to spawn.
+* **levelFound:** The dungeon floor or player level range where this monster is eligible to spawn.
 
-    chance: The weighted probability of this monster being selected during a random encounter check.
+* **chance:** The weighted probability of this monster being selected during a random encounter check.
 
 # 4. Resistances (Elemental & Type)
 
 These values represent the percentage or flat reduction applied to incoming damage/effects of that type.
 
-    ResFire / ResCold / ResElectric: Resistance to elemental magic.
+* **ResFire / ResCold / ResElectric:** Resistance to elemental magic.
 
-    ResMind: Resistance to charms, sleep, or confusion.
+* **ResMind:** Resistance to charms, sleep, or confusion.
 
-    ResPoison / ResDisease: Resistance to status-inflicting debuffs.
+* **ResPoison / ResDisease:** Resistance to status-inflicting debuffs.
 
-    ResMagic / ResSpell: General resistance to being targeted by magic or magical damage.
+* **ResMagic / ResSpell:** General resistance to being targeted by magic or magical damage.
 
-    ResPhysical / ResWeapon: Resistance to standard melee or ranged physical attacks.
+* **ResPhysical / ResWeapon:** Resistance to standard melee or ranged physical attacks.
 
-    ResSpecial: Resistance to unique abilities (like breath weapons or gaze attacks).
+* **ResSpecial:** Resistance to unique abilities (like breath weapons or gaze attacks).
 
 # 5. Ability & Behavior Flags
 
 These are often "bitmasks" where a single number represents multiple toggled abilities.
 
-    specialPropertyFlags: Passive traits (e.g., "Can See Invisible," "Regenerates," "Immune to Criticals").
+* **specialPropertyFlags:** Passive traits (e.g., "Can See Invisible," "Regenerates," "Immune to Criticals").
 
-    specialAttackFlags: On-hit effects (e.g., "Drains Level," "Paralyzes on hit," "Critical Hit").
+* **specialAttackFlags:** On-hit effects (e.g., "Drains Level," "Paralyzes on hit," "Critical Hit").
 
-    spellFlags: Determines which spell lists or specific spells the monster is capable of casting.
+* **spellFlags:** Determines which spell lists or specific spells the monster is capable of casting.
 
-    trapFlags: If the monster is guarding a chest, this defines what kind of traps are likely to be present.
+* **trapFlags:** If the monster is guarding a chest, this defines what kind of traps are likely to be present.
 
 # 6. Attributes (Ability Scores)
 
