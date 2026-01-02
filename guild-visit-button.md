@@ -34,3 +34,40 @@ When to use | Every time you return to town | Only when EXP bar is full/Quest is
 What happens | Opens dialog/assigns tasks | Increases your HP and Level
 
 </div><div _ngcontent-ng-c2054328161="" hide-from-message-actions="" class="table-footer hide-from-message-actions ng-star-inserted"></div></div></table-block></response-element></div></div>
+
+-------------------
+Yes, there is a specific text-based dialog that appears in the Guild Window when you press Visit.
+
+Think of the Guild as a physical location you are entering. When you click Visit, the central text area of the guild screen updates to show a "Welcome" message from the Guild Master.
+
+Here is what that dialog usually includes:
+1. The Welcome Message
+
+The text will officially greet you (e.g., "Welcome to the Warrior's Guild, [Your Name]!"). If you aren't a member yet, it will tell you if you are eligible to join or if you lack specific stats like Strength or Intelligence.
+2. Status Update (The "Check-in")
+
+The Guild Master effectively "scans" your progress. The dialog will tell you:
+
+    Your Current Rank: (e.g., "Novice," "Apprentice," "Master").
+
+    Next Level Progress: It will explicitly state how much more Experience Points (EXP) or Gold you need to reach the next level.
+
+    The "Pinned" Warning: If you have hit your experience cap, the text will often inform you that you must level up before you can earn any more experience.
+
+3. Quest Assignments
+
+This is the most important part of the dialog. In Mordor, leveling isn't always just about EXP.
+
+    If you have the EXP but can't level up, the dialog will say something like: "Before you can advance, you must prove your worth by slaying a [Monster Name]."
+
+    Once you've killed that monster and return to click Visit again, the dialog will update to acknowledge your success: "You have completed your quest! You may now advance."
+
+Why the "Make Level" button is separate
+
+Because of that dialog, the Visit button is essentially a "Refresh/Status" button.
+
+    Visit: Updates the text so you know what to do next.
+
+    Make Level: Only works if the "Visit" text confirms you have met all the requirements.
+
+Would you like me to look up the specific Quest Monsters for a certain guild level so you know what you'll be hunting next?
