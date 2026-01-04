@@ -1,0 +1,1 @@
+Your character has a fixed number of inventory slots. Instead of worrying about pounds or stones, the challenge is simply the number of items you can carry back to the surface before your pack is full.
