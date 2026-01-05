@@ -31,3 +31,49 @@ While the manual describes the Seer as a powerful tool for questing, experienced
 Pro-Tip for Item Hunting
 
 If you are looking for rare loot rather than a quest item, searching for Lairs is usually more effective. Monsters in lairs have a much higher chance of dropping high-quality equipment compared to random encounters.
+
+
+The game treats characters, monsters, and items as distinct data entries with real-time coordinates. Here is how that "search" logic functions behind the scenes:
+1. The Variable Match (Exact String Lookup)
+
+The Seer does not "search" by category; he searches by Exact Item Name.
+
+    When you type in a name, the game scans the current state of the entire 15-level dungeon.
+
+    If you type "Sword" but the item is actually "Iron Sword," the algorithm returns a null result (failure).
+
+    The Check: The game looks for an instance of that specific Item ID currently existing on any tile or within any monster's inventory.
+
+2. The Success Probability (The "Luck" Check)
+
+The Seer is notoriously unreliable because the game applies a probability modifier to the result. The search isn't guaranteed to succeed even if the item exists.
+
+    The Level Modifier: The deeper the item is in the dungeon, the higher the "interference." The game applies a penalty to the success roll based on the item's depth (Level 1 vs. Level 15).
+
+    The Identity Modifier: Items held by a monster (not yet dropped) have a lower base discovery chance than items dropped on the floor (like those left by a dead party).
+
+3. Coordinate Generation
+
+If the probability check passes, the algorithm pulls the Z,X,Y coordinates from the object's data packet:
+
+    Z: The Level (1–15).
+
+    X/Y: The specific tile on the 32×32 or 64×64 grid.
+
+    The "Vague" Result: In some failure states, the algorithm is designed to return only the Level (Z) but not the exact tile, representing the Seer "sensing" a presence but being unable to pinpoint it.
+
+4. The "Movement" Conflict
+
+Because Mordor is a persistent world, the algorithm only provides a snapshot in time.
+
+    If the item is in a monster's inventory, and that monster is part of a "wandering" group, the monster will move every few seconds of game time.
+
+    By the time you walk from the City to Level 10, the X,Y coordinates provided by the Seer are likely already obsolete.
+
+Why the Seer "Fails" Frequently
+
+Most players feel the Seer is broken because of the Item Despawn/Spawn Logic:
+
+    Unique Items: If a unique item hasn't spawned yet, the Seer cannot find it.
+
+    Lairs: Items inside "Lairs" (fixed monster spawns) are often shielded from the Seer's search algorithm until the Lair is triggered or the monster moves out of it.
