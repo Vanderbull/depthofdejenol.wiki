@@ -1,3 +1,73 @@
+	{
+	  "monster_book": {
+		"title": "Monsterboken",
+		"version": "Drakar & Demoner",
+		"creatures": [
+		  {
+		    "name": "Bison",
+		    "scientific_name": "Bison bonasus, Bison bison",
+		    "description": "Wild oxen that roam in massive herds. Bulls are aggressive and dangerous, reaching up to 300cm in length.",
+		    "habitat": [4],
+		    "rarity": "Common",
+		    "quantity": "1T100x20",
+		    "stats": {
+		      "STR": "29 (4T6+15)",
+		      "SIZ": "29 (4T6+15)",
+		      "CON": "17 (3T6+6)",
+		      "DEX": "13 (2T6+6)",
+		      "INT": 5,
+		      "POW": "11 (3T6)"
+		    },
+		    "combat": {
+		      "damage_bonus": "1T10",
+		      "hit_points": 23,
+		      "natural_armor": "Skin (3 points)",
+		      "movement": "L20",
+		      "natural_weapons": [
+		        {"type": "Trampling", "chance": "45%", "damage": "1T6"},
+		        {"type": "Goring", "chance": "65%", "damage": "1T8"}
+		      ]
+		    },
+		    "skills": {
+		      "Spot Danger": "55%"
+		    }
+		  },
+		  {
+		    "name": "Brunbjörn (Brown Bear)",
+		    "scientific_name": "Ursus arctos",
+		    "description": "Omnivorous bears often found in Sweden. They can reach over two meters in length and stand on hind legs to fight.",
+		    "habitat": [3, 5],
+		    "rarity": "Uncommon",
+		    "quantity": "1",
+		    "stats": {
+		      "STR": "20 (3T6+9)",
+		      "SIZ": "20 (3T6+9)",
+		      "CON": "11 (3T6)",
+		      "DEX": "11 (3T6)",
+		      "INT": 5,
+		      "POW": "11 (3T6)"
+		    },
+		    "combat": {
+		      "damage_bonus": "1T4",
+		      "hit_points": 16,
+		      "natural_armor": "Skin (2 points)",
+		      "movement": "L12",
+		      "natural_weapons": [
+		        {"type": "Bite", "chance": "45%", "damage": "1T6 (half damage bonus)"},
+		        {"type": "Claws (x2)", "chance": "55%", "damage": "1T6"},
+		        {"type": "Bear Hug", "chance": "Special", "damage": "2T8"}
+		      ]
+		    },
+		    "skills": {
+		      "Climb": "35%",
+		      "Swim": "80%",
+		      "Track": "35%"
+		    }
+		  }
+		]
+	  }
+	}
+
 # 1. Basic Identity & Visuals
 * **name:** The display name of the monster (e.g., "Goblin Thief").
 * **id:** The unique numerical identifier for this specific monster entry in the database.
