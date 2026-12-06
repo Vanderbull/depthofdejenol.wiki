@@ -1,6 +1,6 @@
 ---
 
-### Depths of Dejenol: Black Lands | Technical Documentation
+### Black Lands | Technical Documentation
 | Resources | Development | Community | Legal & Support |
 | :--- | :--- | :--- | :--- |
 | [Core Mechanics](Mechanics) | [Version History](Changelog) | [Discussion Forum](Discussion) | [Morgue Services](Resurrection) |
