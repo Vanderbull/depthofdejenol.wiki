@@ -1,1 +1,1 @@
-Welcome to the depthofdejenol wiki!
+Welcome!
