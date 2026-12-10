@@ -26,3 +26,23 @@ These files should not be deleted under any circumstance.
 
 
 https://github.com/JKaniarz/libDejenol/blob/master/libDejenol/MLoader.cpp
+
+### MDATA5 (Monsters V) — columns and the `deleted` field
+
+MDATA5 holds one row per monster. The converter exports 56 columns, but the runtime
+CSV has 57 (an extra trailing `unknown`). Notable fields:
+
+- `id`, `name`, `levelFound`, `hits`, `att`, `def`, ... — standard monster stats.
+- `deleted` (column 55) — **not a boolean delete flag.** It is a numeric word
+  (int16) ranging 0–91 (83 distinct values across the 401 monsters; ~97% non-zero).
+  A boolean would be only 0/1. Despite the name, `EncounterBuilder` does **not**
+  filter on it — monsters are selected by `levelFound`, so every monster spawns
+  regardless of this value. There is no boolean "deleted" flag to clear; rows with
+  value `1` (Kobold, Outcast Goblin, Goblin, Numanog, Weaponist, Gargantuan,
+  Footpad, Thug, Pickpocket) are ordinary live monsters, not excluded.
+- `unknown` (column 56) — trailing column present in the exported CSV but not
+  emitted by the converter; its meaning is undocumented.
+
+Implication: do not treat the `deleted` column as a spawn/exclusion flag. If a
+real delete/exclude mechanic is needed, add an explicit boolean field and filter
+on it in EncounterBuilder rather than reusing this numeric column.
