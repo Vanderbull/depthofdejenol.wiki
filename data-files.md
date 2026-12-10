@@ -46,3 +46,17 @@ CSV has 57 (an extra trailing `unknown`). Notable fields:
 Implication: do not treat the `deleted` column as a spawn/exclusion flag. If a
 real delete/exclude mechanic is needed, add an explicit boolean field and filter
 on it in EncounterBuilder rather than reusing this numeric column.
+
+### Column names / header
+
+- The **runtime `MDATA5.csv` already has a 57-name header row** (incl. `deleted`
+  and `unknown`), and the game **consumes it by name** — `gameStateManager.cpp`
+  reads the header line and maps each field via `entry[headers[i]] = fields[i]`
+  (see `loadMonsterData`). So the CSV carries and uses its column names.
+- The **`.MDR` is binary fixed-offset** and cannot hold text column names; its
+  name↔offset map is the converter's `MONSTER_HEADERS` (56 fields) plus the
+  schema below.
+- The authoritative **index↔name schema for all 57 CSV columns** is
+  `tools/monsterconverter/data/MDATA5.columns.csv` (generated from the real
+  header). Note the MDR has 56 fields; the CSV's 57th (`unknown`) is a converter
+  non-output.
