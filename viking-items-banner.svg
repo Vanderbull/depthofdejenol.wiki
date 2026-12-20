@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <rect width="1200" height="320" fill="#12121f"/>
+  <!-- forge / anvil scene, left -->
+  <g>
+    <path d="M60,250 L60,190 L140,190 L140,250 Z" fill="#7a5c3a"/>
+    <path d="M40,190 L160,190 L150,160 L70,160 Z" fill="#b0b0b8"/>
+    <path d="M170,160 L230,160 L230,250 L170,250 Z" fill="#3a3a55"/>
+    <path d="M220,130 L250,100 L265,115 L240,145 Z" fill="#d4a373"/>
+    <circle cx="100" cy="175" r="6" fill="#e8b04a"/>
+    <circle cx="120" cy="168" r="4" fill="#e8b04a"/>
+    <circle cx="140" cy="178" r="5" fill="#e8b04a"/>
+  </g>
+  <text x="600" y="95" font-size="40" fill="#d4a373" font-family="Georgia, serif" text-anchor="middle">The Nine Viking Items</text>
+  <text x="600" y="135" font-size="20" fill="#e8e2d4" font-family="Georgia, serif" text-anchor="middle">a proposed parallel roster — nine equipment, same stats, new names</text>
+  <text x="600" y="245" font-size="20" fill="#e8e2d4" font-family="Georgia, serif" text-anchor="middle">Frostfang · Stormblade · Grimfist · Ravenedge · Ashwood</text>
+  <text x="600" y="278" font-size="20" fill="#e8e2d4" font-family="Georgia, serif" text-anchor="middle">Hideguard · Deepweave · Worldforge · Rimewood</text>
+</svg>
