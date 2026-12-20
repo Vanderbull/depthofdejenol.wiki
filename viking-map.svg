@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <rect width="1200" height="720" fill="#0f1a24"/>
+  <!-- sea -->
+  <rect width="1200" height="720" fill="#16324a"/>
+  <g stroke="#1d4159" stroke-width="2">
+    <path d="M0,120 Q150,100 300,120 T600,120 T900,120 T1200,120"/>
+    <path d="M0,260 Q150,240 300,260 T600,260 T900,260 T1200,260"/>
+    <path d="M0,420 Q150,400 300,420 T600,420 T900,420 T1200,420"/>
+    <path d="M0,580 Q150,560 300,580 T600,580 T900,580 T1200,580"/>
+  </g>
+  <!-- land masses (9 regions) -->
+  <g font-family="Georgia, serif" text-anchor="middle" fill="#e8e2d4">
+    <!-- Nordmenn: west coast -->
+    <path d="M0,180 L180,160 L220,260 L180,340 L0,360 Z" fill="#3f5a3a"/>
+    <text x="110" y="270" font-size="18">Nordmenn</text>
+    <!-- Alfar: northwest forests -->
+    <path d="M240,120 L420,110 L460,220 L400,300 L260,280 Z" fill="#4f7a4a"/>
+    <text x="350" y="210" font-size="18">Alfar</text>
+    <!-- Jotnar: highlands north -->
+    <path d="M480,80 L720,70 L780,200 L700,290 L500,270 Z" fill="#8b8b9e"/>
+    <text x="630" y="190" font-size="18">Jotnar</text>
+    <!-- Dvergar: central mountains -->
+    <path d="M520,320 L760,310 L820,420 L720,520 L540,500 Z" fill="#6e6e7a"/>
+    <text x="670" y="420" font-size="18">Dvergar</text>
+    <!-- Svartar: deep south caverns -->
+    <path d="M300,440 L520,430 L580,560 L460,660 L320,640 Z" fill="#2a2a38"/>
+    <text x="440" y="550" font-size="18">Svartar</text>
+    <!-- Thursar: east brutes -->
+    <path d="M820,300 L1040,290 L1120,420 L1020,560 L840,520 Z" fill="#7a4a3a"/>
+    <text x="980" y="430" font-size="18">Thursar</text>
+    <!-- Myrkfar: shadowed east -->
+    <path d="M900,480 L1080,470 L1140,600 L1000,700 L920,660 Z" fill="#1a1a24"/>
+    <text x="1020" y="600" font-size="18">Myrkfar</text>
+    <!-- Draugar: southern isles -->
+    <path d="M120,620 L320,610 L380,700 L200,710 L140,680 Z" fill="#4a4a5a"/>
+    <text x="250" y="665" font-size="18">Draugar</text>
+    <!-- Styrmir: southeast trolls -->
+    <path d="M860,620 L1080,610 L1160,700 L960,710 L880,680 Z" fill="#6e6e7a"/>
+    <text x="1020" y="665" font-size="18">Styrmir</text>
+  </g>
+  <text x="600" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#d4a373">The Nine Peoples — approximate lands</text>
+</svg>

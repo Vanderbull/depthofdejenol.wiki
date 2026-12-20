@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b2f"/>
+      <stop offset="1" stop-color="#0d0d18"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a5c3a"/>
+      <stop offset="0.5" stop-color="#d4a373"/>
+      <stop offset="1" stop-color="#7a5c3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <g fill="#d4a373" opacity="0.45">
+    <circle cx="70" cy="60" r="3"/><circle cx="120" cy="110" r="2"/><circle cx="50" cy="180" r="2.5"/>
+    <circle cx="1130" cy="60" r="3"/><circle cx="1080" cy="120" r="2"/><circle cx="1150" cy="200" r="2.5"/>
+    <circle cx="600" cy="40" r="2"/><circle cx="900" cy="40" r="2"/>
+  </g>
+  <!-- longship -->
+  <g transform="translate(600,210)">
+    <rect x="-4" y="-150" width="8" height="260" fill="#4a3826"/>
+    <path d="M0,-150 L0,60 L150,60 Z" fill="#c9c2b0" opacity="0.92"/>
+    <path d="M0,-150 L0,60 L-150,60 Z" fill="#a89f8c" opacity="0.8"/>
+    <path d="M-210,60 Q-160,110 0,110 Q160,110 210,60 L190,85 Q0,135 -190,85 Z" fill="url(#wood)"/>
+    <path d="M-210,60 Q-160,110 0,110" fill="none" stroke="#5a4632" stroke-width="3"/>
+    <path d="M210,60 Q160,110 0,110" fill="none" stroke="#5a4632" stroke-width="3"/>
+  </g>
+  <text x="600" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#d4a373">The Nine Viking Races</text>
+  <text x="600" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#c9c2b0">A parallel, proposed roster for the Depths of Dejenol</text>
+  <text x="600" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#8b8577">Nordmenn · Alfar · Jotnar · Dvergar · Svartar · Thursar · Myrkfar · Draugar · Styrmir</text>
+</svg>

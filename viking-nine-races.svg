@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+  <rect width="1200" height="620" fill="#12121f"/>
+  <g font-family="Georgia, serif" text-anchor="middle" fill="#e8e2d4">
+    <text x="600" y="44" font-size="30" fill="#d4a373">The Nine Peoples</text>
+  </g>
+  <!-- 3x3 grid of symbols -->
+  <g transform="scale(1)">
+    <!-- Nordmenn (ship) -->
+    <g transform="translate(200,180)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <path d="M-60,40 L60,40 L40,70 L-40,70 Z" fill="#d4a373"/>
+      <path d="M0,40 L0,-40 L45,40 Z" fill="#c9c2b0"/>
+      <rect x="-3" y="-50" width="6" height="95" fill="#7a5c3a"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Nordmenn</text>
+    </g>
+    <!-- Alfar (tree) -->
+    <g transform="translate(470,180)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <rect x="-6" y="-10" width="12" height="60" fill="#7a5c3a"/>
+      <circle cx="0" cy="-45" r="40" fill="#4f7a4a"/>
+      <circle cx="-30" cy="-25" r="28" fill="#5d8a58"/>
+      <circle cx="30" cy="-25" r="28" fill="#3f6a3c"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Alfar</text>
+    </g>
+    <!-- Jotnar (mountain) -->
+    <g transform="translate(740,180)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <path d="M-80,60 L-20,-40 L40,60 Z" fill="#8b8b9e"/>
+      <path d="M20,60 L90,-20 L110,60 Z" fill="#6e6e82"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Jotnar</text>
+    </g>
+    <!-- Dvergar (anvil) -->
+    <g transform="translate(200,420)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <path d="M-50,-30 L50,-30 L40,10 L50,30 L-50,30 L-40,10 Z" fill="#b0b0b8"/>
+      <rect x="-60" y="-45" width="120" height="16" rx="4" fill="#8a8a94"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Dvergar</text>
+    </g>
+    <!-- Svartar (cave/forge) -->
+    <g transform="translate(470,420)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <path d="M-60,60 L-60,-10 Q0,-60 60,-10 L60,60 Z" fill="#0a0a12"/>
+      <path d="M-30,60 L-30,-20 Q0,-45 30,-20 L30,60 Z" fill="#c9a24a" opacity="0.8"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Svartar</text>
+    </g>
+    <!-- Thursar (axe) -->
+    <g transform="translate(740,420)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <rect x="-20" y="-60" width="10" height="130" fill="#7a5c3a"/>
+      <path d="M-10,-60 L60,-90 L70,-60 L-10,-30 Z" fill="#b0b0b8"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Thursar</text>
+    </g>
+    <!-- Myrkfar (shadow/skull) -->
+    <g transform="translate(200,620)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <path d="M-40,-40 Q0,-70 40,-40 Q50,-10 30,20 Q0,40 -30,20 Q-50,-10 -40,-40 Z" fill="#1a1a24" stroke="#5a5a70"/>
+      <circle cx="-16" cy="-5" r="6" fill="#d4a373"/><circle cx="16" cy="-5" r="6" fill="#d4a373"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Myrkfar</text>
+    </g>
+    <!-- Draugar (ghost) -->
+    <g transform="translate(470,620)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <path d="M-35,-50 Q0,-80 35,-50 L35,30 Q20,10 10,30 Q0,10 -10,30 Q-20,10 -35,30 Z" fill="#b8b8c8" opacity="0.85"/>
+      <circle cx="-12" cy="-15" r="5" fill="#12121f"/><circle cx="12" cy="-15" r="5" fill="#12121f"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Draugar</text>
+    </g>
+    <!-- Styrmir (troll/rock) -->
+    <g transform="translate(740,620)">
+      <rect x="-90" y="-70" width="180" height="140" rx="10" fill="#1c1c2e" stroke="#3a3a55"/>
+      <path d="M-70,60 L-40,-30 L0,-60 L40,-30 L70,60 Z" fill="#6e6e7a"/>
+      <circle cx="-22" cy="-5" r="7" fill="#12121f"/><circle cx="22" cy="-5" r="7" fill="#12121f"/>
+      <text x="0" y="100" font-size="18" fill="#e8e2d4">Styrmir</text>
+    </g>
+  </g>
+</svg>
