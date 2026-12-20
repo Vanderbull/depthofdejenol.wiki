@@ -1,6 +1,6 @@
 # The Nine Viking Races — Background
 
-![The Nine Viking Races](viking-banner.svg)
+![The Nine Viking Races](viking-banner.png)
 
 This is the background story for the **nine viking-inspired races** proposed on
 [Viking-Bloodlines](Viking-Bloodlines.md). They mirror the current nine playable
@@ -66,7 +66,7 @@ and death below, and the Jotnar and Thursar who have clashed with whatever
 sleepers the deep holds. The proposed viking roster is a lens on that world:
 nine peoples, one land, one deep.
 
-![The Nine Peoples — approximate lands](viking-map.svg)
+![The Nine Peoples — approximate lands](viking-map.png)
 
 ## The Nine Today
 
@@ -82,7 +82,7 @@ nine peoples, one land, one deep.
 | Draugar | undead / Good only | the between | Vitality Resistance |
 | Styrmir | troll / all G-N-E | the southeast trolls | Regrow |
 
-![The Nine Peoples](viking-nine-races.svg)
+![The Nine Peoples](viking-nine-races.png)
 
 ---
 
